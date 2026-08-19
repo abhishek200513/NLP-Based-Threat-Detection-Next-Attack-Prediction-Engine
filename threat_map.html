@@ -1,0 +1,3106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_08e318dac1df6994adca85dc57a9c5c7 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+    <script src="https://cdn.jsdelivr.net/gh/python-visualization/folium@main/folium/templates/leaflet_heat.min.js"></script>
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_08e318dac1df6994adca85dc57a9c5c7" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_08e318dac1df6994adca85dc57a9c5c7 = L.map(
+                "map_08e318dac1df6994adca85dc57a9c5c7",
+                {
+                    center: [20.0, 0.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 2,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_63211264b8fa5190ffefddcc4f8bf81f = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_63211264b8fa5190ffefddcc4f8bf81f.addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+            var heat_map_7a46757b2780b9ca87c361decf6e2040 = L.heatLayer(
+                [[32.4279, 53.688, 2.5], [20.0171109, 103.378253, 2.5], [32.4279, 53.688, 5.0], [52.9349502, -6.8757804, 5.0], [36.0298066, 139.5524576, 2.5], [36.2048, 138.2529, 2.5], [32.4279, 53.688, 2.5], [51.5434467, -0.0066989, 2.5], [22.2818333, 114.1582831, 2.5], [34.0797061, -117.2350165, 1.0], [32.4279, 53.688, 8.0], [34.0522, -118.2437, 8.0], [18.1954947, -63.0750234, 2.5], [18.1954947, -63.0750234, 3.5], [18.1954947, -63.0750234, 2.5], [37.8220029, -96.878431, 2.5], [51.0, 10.0, 4.0], [61.524, 105.3188, 4.0], [48.3794, 31.1656, 4.0], [1.357107, 103.8194992, 2.5], [37.0902, -95.7129, 2.5], [32.4279, 53.688, 2.5], [46.603354, 1.8883335, 2.5], [34.6705941, 50.8800096, 1.0], [36.2048, 138.2529, 2.5], [35.9166678, 14.4819675, 1.0], [45.0195162, 38.9678978, 1.0], [45.9852129, 24.6859225, 1.0], [36.638392, 127.6961188, 1.0], [36.638392, 127.6961188, 1.0], [32.4279, 53.688, 1.0], [32.4279, 53.688, 1.0], [31.0461, 34.8516, 1.0], [26.0667, 50.5577, 1.0], [25.3548, 51.1839, 1.0], [47.0910996, 27.472798, 1.0], [32.4279, 53.688, 1.0], [31.0461, 34.8516, 1.0], [3.113747, 117.2463185, 1.0], [32.4279, 53.688, 1.0], [60.2049646, 24.6559783, 1.0], [47.0910996, 27.472798, 1.0], [31.0461, 34.8516, 1.0], [26.0667, 50.5577, 1.0], [32.4279, 53.688, 1.0], [29.3117, 47.4818, 1.0], [32.4279, 53.688, 2.0], [0.4664372, 9.4022009, 1.0], [32.4279, 53.688, 1.0], [21.0000287, 57.0036901, 1.0], [31.1667049, 36.941628, 1.0], [32.4279, 53.688, 1.0], [25.3548, 51.1839, 1.0], [35.6892523, 51.3896004, 1.0], [32.4279, 53.688, 1.0], [20.0171109, 103.378253, 1.0], [-7.0269127, 110.408695, 1.0], [32.4279, 53.688, 1.0], [35.6892523, 51.3896004, 1.0], [33.8750629, 35.843409, 1.0], [32.4279, 53.688, 2.0], [32.4279, 53.688, 1.0], [32.4279, 53.688, 1.0], [34.6705941, 50.8800096, 1.0], [32.4279, 53.688, 1.0], [32.4279, 53.688, 1.0], [29.3117, 47.4818, 1.0], [25.3548, 51.1839, 1.0], [-8.7367964, 115.2249756, 1.0], [32.4279, 53.688, 1.0], [15.7835, -90.2308, 1.0], [61.524, 105.3188, 1.0], [48.3794, 31.1656, 1.0], [34.0554039, -118.442059, 1.0], [14.5844444, 29.4917691, 1.0], [20.0171109, 103.378253, 1.0], [15.7835, -90.2308, 1.0], [16.3700359, -2.2900239, 1.0], [15.7835, -90.2308, 1.0], [34.5412252, 108.9237067, 1.0], [51.1834695, -0.8607232, 1.0], [54.7023545, -3.2765753, 1.0], [48.3794, 31.1656, 1.0], [15.7835, -90.2308, 1.0], [32.4279, 53.688, 2.0], [19.1399952, -72.3570972, 1.0], [-2.4833826, 117.8902853, 2.0], [32.4279, 53.688, 2.0], [20.5937, 78.9629, 2.0], [44.5405047, -99.0053027, 2.0], [20.5937, 78.9629, 2.0], [20.5937, 78.9629, 2.0], [20.5937, 78.9629, 2.0], [51.2086975, 89.2343748, 2.0], [20.5937, 78.9629, 2.0], [38.424604, 21.0213306, 2.0], [29.7589382, -95.3676974, 2.0], [38.8950982, -77.0363849, 2.0], [44.4308975, -89.6884637, 1.0], [20.5937, 78.9629, 2.0], [20.5937, 78.9629, 2.0], [34.5802074, -105.996047, 2.0], [20.5937, 78.9629, 2.0], [20.5937, 78.9629, 2.0], [41.8755616, -87.6244212, 2.0], [32.7884363, -79.9399309, 2.0], [28.6138954, 77.2090057, 2.0], [20.5937, 78.9629, 2.0], [20.5937, 78.9629, 2.0], [20.5937, 78.9629, 1.0], [33.7326257, 77.1868783, 1.0], [38.424604, 21.0213306, 2.0], [20.5937, 78.9629, 2.0], [41.8755616, -87.6244212, 2.0], [37.0902, -95.7129, 1.0], [20.5937, 78.9629, 2.0], [20.5937, 78.9629, 2.0], [20.5937, 78.9629, 2.0], [38.8693955, -77.0258443, 2.0], [38.8950982, -77.0363849, 2.0], [47.654857, -116.7162916, 2.5], [39.5162401, -76.9382069, 2.5], [42.3788774, -72.032366, 2.5], [40.7127281, -74.0060152, 2.5], [32.7762719, -96.7968559, 2.5], [38.6569083, -90.3103443, 2.5], [37.2435967, -97.4792142, 2.5], [54.7023545, -3.2765753, 1.0], [53.7609, -98.8139, 3.5], [33.8750629, 35.843409, 2.0]],
+                {
+  "minOpacity": 0.5,
+  "maxZoom": 10,
+  "radius": 25,
+  "blur": 15,
+}
+            );
+        
+    
+            heat_map_7a46757b2780b9ca87c361decf6e2040.addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+            var circle_marker_e2e1f9a6cc4a68ab1ec9f3de3d774866 = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_32c10d8f93a5f2e76439111eeffb0365 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e561cae7f47512a9f21f43b374752b1f = $(`<div id="html_e561cae7f47512a9f21f43b374752b1f" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Iran)</div>`)[0];
+                popup_32c10d8f93a5f2e76439111eeffb0365.setContent(html_e561cae7f47512a9f21f43b374752b1f);
+            
+        
+
+        circle_marker_e2e1f9a6cc4a68ab1ec9f3de3d774866.bindPopup(popup_32c10d8f93a5f2e76439111eeffb0365)
+        ;
+
+        
+    
+    
+            var circle_marker_46f2ceb983becc465c29ddf3056d28ee = L.circleMarker(
+                [20.0171109, 103.378253],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_70ad321955feb0019ae7a88022ec5940 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd8a2a4bd57e656dc0488c626bfb8134 = $(`<div id="html_bd8a2a4bd57e656dc0488c626bfb8134" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (La)</div>`)[0];
+                popup_70ad321955feb0019ae7a88022ec5940.setContent(html_bd8a2a4bd57e656dc0488c626bfb8134);
+            
+        
+
+        circle_marker_46f2ceb983becc465c29ddf3056d28ee.bindPopup(popup_70ad321955feb0019ae7a88022ec5940)
+        ;
+
+        
+    
+    
+            var circle_marker_7b0bf3e02f6b55253fd2224d063ebc26 = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.5, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_de6128bc7d0bd3cc1eac23c031acb072 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b1f18be46ee562534ec8b551c41fb352 = $(`<div id="html_b1f18be46ee562534ec8b551c41fb352" style="width: 100.0%; height: 100.0%;">cyberattack — severity 5.0 (Iran)</div>`)[0];
+                popup_de6128bc7d0bd3cc1eac23c031acb072.setContent(html_b1f18be46ee562534ec8b551c41fb352);
+            
+        
+
+        circle_marker_7b0bf3e02f6b55253fd2224d063ebc26.bindPopup(popup_de6128bc7d0bd3cc1eac23c031acb072)
+        ;
+
+        
+    
+    
+            var circle_marker_61ae21ba1d2ee6ca68e3cfda068db333 = L.circleMarker(
+                [52.9349502, -6.8757804],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 7.5, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_04b453824319e6899ea78d05a97e523c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_11e84b55484fb87d5f4aeb29e7d76265 = $(`<div id="html_11e84b55484fb87d5f4aeb29e7d76265" style="width: 100.0%; height: 100.0%;">cyberattack — severity 5.0 (The Central Valley)</div>`)[0];
+                popup_04b453824319e6899ea78d05a97e523c.setContent(html_11e84b55484fb87d5f4aeb29e7d76265);
+            
+        
+
+        circle_marker_61ae21ba1d2ee6ca68e3cfda068db333.bindPopup(popup_04b453824319e6899ea78d05a97e523c)
+        ;
+
+        
+    
+    
+            var circle_marker_512b1190fe8a9e9406129336d9138eb3 = L.circleMarker(
+                [36.0298066, 139.5524576],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_31b2810e2f09167bc8ae8df31f267ffc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_25ccfe70d6a0c1154c6862cad12a7cf4 = $(`<div id="html_25ccfe70d6a0c1154c6862cad12a7cf4" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Glico)</div>`)[0];
+                popup_31b2810e2f09167bc8ae8df31f267ffc.setContent(html_25ccfe70d6a0c1154c6862cad12a7cf4);
+            
+        
+
+        circle_marker_512b1190fe8a9e9406129336d9138eb3.bindPopup(popup_31b2810e2f09167bc8ae8df31f267ffc)
+        ;
+
+        
+    
+    
+            var circle_marker_b0c4429819d420b21306ae6beb8b482a = L.circleMarker(
+                [36.2048, 138.2529],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_aaa737358ed63dcc421c2751361bffdb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c10b5ac4dde5deb39faa945cb5283feb = $(`<div id="html_c10b5ac4dde5deb39faa945cb5283feb" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Japan)</div>`)[0];
+                popup_aaa737358ed63dcc421c2751361bffdb.setContent(html_c10b5ac4dde5deb39faa945cb5283feb);
+            
+        
+
+        circle_marker_b0c4429819d420b21306ae6beb8b482a.bindPopup(popup_aaa737358ed63dcc421c2751361bffdb)
+        ;
+
+        
+    
+    
+            var circle_marker_f27df53c5a2edff872578ee29eb0a300 = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_a209e8028d64aa98e703a1c86a6a7434 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ddfc5a0c27b9f514248ca2deb4d372a8 = $(`<div id="html_ddfc5a0c27b9f514248ca2deb4d372a8" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Iran)</div>`)[0];
+                popup_a209e8028d64aa98e703a1c86a6a7434.setContent(html_ddfc5a0c27b9f514248ca2deb4d372a8);
+            
+        
+
+        circle_marker_f27df53c5a2edff872578ee29eb0a300.bindPopup(popup_a209e8028d64aa98e703a1c86a6a7434)
+        ;
+
+        
+    
+    
+            var circle_marker_5927bf432b0c3157b34bd7b8ad9324fb = L.circleMarker(
+                [51.5434467, -0.0066989],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_57a31039b78f1c28fff5650fcb016e27 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_174488689c996de62df99be38eb0daa2 = $(`<div id="html_174488689c996de62df99be38eb0daa2" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Krispy Kreme)</div>`)[0];
+                popup_57a31039b78f1c28fff5650fcb016e27.setContent(html_174488689c996de62df99be38eb0daa2);
+            
+        
+
+        circle_marker_5927bf432b0c3157b34bd7b8ad9324fb.bindPopup(popup_57a31039b78f1c28fff5650fcb016e27)
+        ;
+
+        
+    
+    
+            var circle_marker_3b550781f0acd79637ba64b6daf87680 = L.circleMarker(
+                [22.2818333, 114.1582831],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_b48b651f1298f37ffa45a9bb4a3b211e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c733467c161b709a622e36507235568c = $(`<div id="html_c733467c161b709a622e36507235568c" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Hong Kong)</div>`)[0];
+                popup_b48b651f1298f37ffa45a9bb4a3b211e.setContent(html_c733467c161b709a622e36507235568c);
+            
+        
+
+        circle_marker_3b550781f0acd79637ba64b6daf87680.bindPopup(popup_b48b651f1298f37ffa45a9bb4a3b211e)
+        ;
+
+        
+    
+    
+            var circle_marker_fcbab12a33b3c420f12fd26c7728fdff = L.circleMarker(
+                [34.0797061, -117.2350165],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_5d18ca42de60fdfa6d58293d4165a8cc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b5f5e8facf9b0eac60bc5722df833ea0 = $(`<div id="html_b5f5e8facf9b0eac60bc5722df833ea0" style="width: 100.0%; height: 100.0%;">cyberattack — severity 1.0 (Clorox)</div>`)[0];
+                popup_5d18ca42de60fdfa6d58293d4165a8cc.setContent(html_b5f5e8facf9b0eac60bc5722df833ea0);
+            
+        
+
+        circle_marker_fcbab12a33b3c420f12fd26c7728fdff.bindPopup(popup_5d18ca42de60fdfa6d58293d4165a8cc)
+        ;
+
+        
+    
+    
+            var circle_marker_d4ebc1916dec18f498825fcc6dbc5ede = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_308602be338516d4037a131c282db613 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bce5ab342b4f3be6d29e97dbaf542d23 = $(`<div id="html_bce5ab342b4f3be6d29e97dbaf542d23" style="width: 100.0%; height: 100.0%;">cyberattack — severity 8.0 (Iran)</div>`)[0];
+                popup_308602be338516d4037a131c282db613.setContent(html_bce5ab342b4f3be6d29e97dbaf542d23);
+            
+        
+
+        circle_marker_d4ebc1916dec18f498825fcc6dbc5ede.bindPopup(popup_308602be338516d4037a131c282db613)
+        ;
+
+        
+    
+    
+            var circle_marker_6be87b359b30a00e0f62013b28a5fc7a = L.circleMarker(
+                [34.0522, -118.2437],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 12.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_b77320cdf168cd7d0afb17fc1ea2ced7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_44e730311e590c550de312254e1ccc4f = $(`<div id="html_44e730311e590c550de312254e1ccc4f" style="width: 100.0%; height: 100.0%;">cyberattack — severity 8.0 (Los Angeles)</div>`)[0];
+                popup_b77320cdf168cd7d0afb17fc1ea2ced7.setContent(html_44e730311e590c550de312254e1ccc4f);
+            
+        
+
+        circle_marker_6be87b359b30a00e0f62013b28a5fc7a.bindPopup(popup_b77320cdf168cd7d0afb17fc1ea2ced7)
+        ;
+
+        
+    
+    
+            var circle_marker_a942324b30166be050f8e5cbb33abe73 = L.circleMarker(
+                [18.1954947, -63.0750234],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_89efa125fa3748641b17b82fe5e7ec96 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6ce5d39c285263700c3df4cacab8a2f = $(`<div id="html_b6ce5d39c285263700c3df4cacab8a2f" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Ai)</div>`)[0];
+                popup_89efa125fa3748641b17b82fe5e7ec96.setContent(html_b6ce5d39c285263700c3df4cacab8a2f);
+            
+        
+
+        circle_marker_a942324b30166be050f8e5cbb33abe73.bindPopup(popup_89efa125fa3748641b17b82fe5e7ec96)
+        ;
+
+        
+    
+    
+            var circle_marker_6447be618c793621372fbb6968887883 = L.circleMarker(
+                [18.1954947, -63.0750234],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.25, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_8e703a8633b2adb614aba19b98109221 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9db6a64cf249f98259a23d7231f7f9cf = $(`<div id="html_9db6a64cf249f98259a23d7231f7f9cf" style="width: 100.0%; height: 100.0%;">cyberattack — severity 3.5 (Ai)</div>`)[0];
+                popup_8e703a8633b2adb614aba19b98109221.setContent(html_9db6a64cf249f98259a23d7231f7f9cf);
+            
+        
+
+        circle_marker_6447be618c793621372fbb6968887883.bindPopup(popup_8e703a8633b2adb614aba19b98109221)
+        ;
+
+        
+    
+    
+            var circle_marker_beaa18a51c535cd675a974178d426ff0 = L.circleMarker(
+                [18.1954947, -63.0750234],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_2ea294e04fa1a0625ea747b4ca511373 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cfa90e255b696fff944b9b40582d25b7 = $(`<div id="html_cfa90e255b696fff944b9b40582d25b7" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Ai)</div>`)[0];
+                popup_2ea294e04fa1a0625ea747b4ca511373.setContent(html_cfa90e255b696fff944b9b40582d25b7);
+            
+        
+
+        circle_marker_beaa18a51c535cd675a974178d426ff0.bindPopup(popup_2ea294e04fa1a0625ea747b4ca511373)
+        ;
+
+        
+    
+    
+            var circle_marker_946b36a1a27dcf58357a975b7463d249 = L.circleMarker(
+                [37.8220029, -96.878431],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_192b805310e3fc02d64664e4fe487db3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3886628f6ab58e943dfa1658a17ced9d = $(`<div id="html_3886628f6ab58e943dfa1658a17ced9d" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Kansas State)</div>`)[0];
+                popup_192b805310e3fc02d64664e4fe487db3.setContent(html_3886628f6ab58e943dfa1658a17ced9d);
+            
+        
+
+        circle_marker_946b36a1a27dcf58357a975b7463d249.bindPopup(popup_192b805310e3fc02d64664e4fe487db3)
+        ;
+
+        
+    
+    
+            var circle_marker_d7b0b03166c16b1799da7ad20b77a74c = L.circleMarker(
+                [51.0, 10.0],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_bb4120bb5ef59d6c175497e2356d26e6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_411ddf5f63b1e57eaefc0f8a9ea68c62 = $(`<div id="html_411ddf5f63b1e57eaefc0f8a9ea68c62" style="width: 100.0%; height: 100.0%;">cyberattack — severity 4.0 (Europe)</div>`)[0];
+                popup_bb4120bb5ef59d6c175497e2356d26e6.setContent(html_411ddf5f63b1e57eaefc0f8a9ea68c62);
+            
+        
+
+        circle_marker_d7b0b03166c16b1799da7ad20b77a74c.bindPopup(popup_bb4120bb5ef59d6c175497e2356d26e6)
+        ;
+
+        
+    
+    
+            var circle_marker_c51cb510073874a5b5031bb5d2c1faf2 = L.circleMarker(
+                [61.524, 105.3188],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_a8ebf7192357626d99f35b9d1ba92cd2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c275adff128b4a6b9381133d2a741b5d = $(`<div id="html_c275adff128b4a6b9381133d2a741b5d" style="width: 100.0%; height: 100.0%;">cyberattack — severity 4.0 (Russia)</div>`)[0];
+                popup_a8ebf7192357626d99f35b9d1ba92cd2.setContent(html_c275adff128b4a6b9381133d2a741b5d);
+            
+        
+
+        circle_marker_c51cb510073874a5b5031bb5d2c1faf2.bindPopup(popup_a8ebf7192357626d99f35b9d1ba92cd2)
+        ;
+
+        
+    
+    
+            var circle_marker_6f6e98dc6d9eaa8791fbc83f56378a72 = L.circleMarker(
+                [48.3794, 31.1656],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 6.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_70137fa7154119ec68e1e13f39a4d5c9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5ee605e712cdfa2eb4c80a2779d8b248 = $(`<div id="html_5ee605e712cdfa2eb4c80a2779d8b248" style="width: 100.0%; height: 100.0%;">cyberattack — severity 4.0 (Ukraine)</div>`)[0];
+                popup_70137fa7154119ec68e1e13f39a4d5c9.setContent(html_5ee605e712cdfa2eb4c80a2779d8b248);
+            
+        
+
+        circle_marker_6f6e98dc6d9eaa8791fbc83f56378a72.bindPopup(popup_70137fa7154119ec68e1e13f39a4d5c9)
+        ;
+
+        
+    
+    
+            var circle_marker_729045f556ae3eb65673c03791b94ea6 = L.circleMarker(
+                [1.357107, 103.8194992],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_dc42e468b4fd0bbc6658584b064f6cb1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_01407d06129464c0bc584d27289a44d5 = $(`<div id="html_01407d06129464c0bc584d27289a44d5" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Singapore)</div>`)[0];
+                popup_dc42e468b4fd0bbc6658584b064f6cb1.setContent(html_01407d06129464c0bc584d27289a44d5);
+            
+        
+
+        circle_marker_729045f556ae3eb65673c03791b94ea6.bindPopup(popup_dc42e468b4fd0bbc6658584b064f6cb1)
+        ;
+
+        
+    
+    
+            var circle_marker_63a0a73feae2b33d7bd77021935a903d = L.circleMarker(
+                [37.0902, -95.7129],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_573036bcab91c036f92d5826b7bb5a74 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e1f30c63160e589c3d2585c7c6fc20b = $(`<div id="html_3e1f30c63160e589c3d2585c7c6fc20b" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Us)</div>`)[0];
+                popup_573036bcab91c036f92d5826b7bb5a74.setContent(html_3e1f30c63160e589c3d2585c7c6fc20b);
+            
+        
+
+        circle_marker_63a0a73feae2b33d7bd77021935a903d.bindPopup(popup_573036bcab91c036f92d5826b7bb5a74)
+        ;
+
+        
+    
+    
+            var circle_marker_de6b84f0ec344d85112c1515fdb158e2 = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_879937ff457691b72b1c3d7395aa0f72 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9734915dae4111d1dbebb39323c4f914 = $(`<div id="html_9734915dae4111d1dbebb39323c4f914" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Iran)</div>`)[0];
+                popup_879937ff457691b72b1c3d7395aa0f72.setContent(html_9734915dae4111d1dbebb39323c4f914);
+            
+        
+
+        circle_marker_de6b84f0ec344d85112c1515fdb158e2.bindPopup(popup_879937ff457691b72b1c3d7395aa0f72)
+        ;
+
+        
+    
+    
+            var circle_marker_4dd2a9002709d369a00c90774a33c19a = L.circleMarker(
+                [46.603354, 1.8883335],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_482c1e110610014ea933cbd7356d62b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1ea054da315dcbeff48191c0ff7e09f6 = $(`<div id="html_1ea054da315dcbeff48191c0ff7e09f6" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (France)</div>`)[0];
+                popup_482c1e110610014ea933cbd7356d62b3.setContent(html_1ea054da315dcbeff48191c0ff7e09f6);
+            
+        
+
+        circle_marker_4dd2a9002709d369a00c90774a33c19a.bindPopup(popup_482c1e110610014ea933cbd7356d62b3)
+        ;
+
+        
+    
+    
+            var circle_marker_866383bc664f67b93d2d3fd8ad985051 = L.circleMarker(
+                [34.6705941, 50.8800096],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_278091bff5f3915c2ad8a40d05b5c5ec = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_34bac5e5abad41670f172a452d08afe1 = $(`<div id="html_34bac5e5abad41670f172a452d08afe1" style="width: 100.0%; height: 100.0%;">cyberattack — severity 1.0 (إيراني)</div>`)[0];
+                popup_278091bff5f3915c2ad8a40d05b5c5ec.setContent(html_34bac5e5abad41670f172a452d08afe1);
+            
+        
+
+        circle_marker_866383bc664f67b93d2d3fd8ad985051.bindPopup(popup_278091bff5f3915c2ad8a40d05b5c5ec)
+        ;
+
+        
+    
+    
+            var circle_marker_ff84791662597e9e463004b89be98002 = L.circleMarker(
+                [36.2048, 138.2529],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_50f9d71abe40664adc80b784e284f7af = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_76bc73be8df62bd816fabb632885f4e6 = $(`<div id="html_76bc73be8df62bd816fabb632885f4e6" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Japan)</div>`)[0];
+                popup_50f9d71abe40664adc80b784e284f7af.setContent(html_76bc73be8df62bd816fabb632885f4e6);
+            
+        
+
+        circle_marker_ff84791662597e9e463004b89be98002.bindPopup(popup_50f9d71abe40664adc80b784e284f7af)
+        ;
+
+        
+    
+    
+            var circle_marker_20c48d237ac2d93d3e155381824ce0b5 = L.circleMarker(
+                [35.9166678, 14.4819675],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_41273bfe6c4efdd6bbbc06b7a7a67f40 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b2c9c5cc7a126dbbae51a6bff3732da8 = $(`<div id="html_b2c9c5cc7a126dbbae51a6bff3732da8" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Baltiku)</div>`)[0];
+                popup_41273bfe6c4efdd6bbbc06b7a7a67f40.setContent(html_b2c9c5cc7a126dbbae51a6bff3732da8);
+            
+        
+
+        circle_marker_20c48d237ac2d93d3e155381824ce0b5.bindPopup(popup_41273bfe6c4efdd6bbbc06b7a7a67f40)
+        ;
+
+        
+    
+    
+            var circle_marker_99d354b58a3308e7a2d579d395ff598a = L.circleMarker(
+                [45.0195162, 38.9678978],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_c653b54b13cd391609fba74407f58179 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b0abddce2a19032a1a7387cbc7ff4f29 = $(`<div id="html_b0abddce2a19032a1a7387cbc7ff4f29" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Нато)</div>`)[0];
+                popup_c653b54b13cd391609fba74407f58179.setContent(html_b0abddce2a19032a1a7387cbc7ff4f29);
+            
+        
+
+        circle_marker_99d354b58a3308e7a2d579d395ff598a.bindPopup(popup_c653b54b13cd391609fba74407f58179)
+        ;
+
+        
+    
+    
+            var circle_marker_52315e89dfe51de1eeea441912826a6f = L.circleMarker(
+                [45.9852129, 24.6859225],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_700ab96a91c7078a5b0e16435725d4bd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c48279f2e3b5b9da03d4255c88c61074 = $(`<div id="html_c48279f2e3b5b9da03d4255c88c61074" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Romania)</div>`)[0];
+                popup_700ab96a91c7078a5b0e16435725d4bd.setContent(html_c48279f2e3b5b9da03d4255c88c61074);
+            
+        
+
+        circle_marker_52315e89dfe51de1eeea441912826a6f.bindPopup(popup_700ab96a91c7078a5b0e16435725d4bd)
+        ;
+
+        
+    
+    
+            var circle_marker_eea3868e47866e12c791d5a666d072d5 = L.circleMarker(
+                [36.638392, 127.6961188],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_969712e210ee1490e65060f538304d5c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1b1d3573e2e1bb744a211af934aa831d = $(`<div id="html_1b1d3573e2e1bb744a211af934aa831d" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Korea)</div>`)[0];
+                popup_969712e210ee1490e65060f538304d5c.setContent(html_1b1d3573e2e1bb744a211af934aa831d);
+            
+        
+
+        circle_marker_eea3868e47866e12c791d5a666d072d5.bindPopup(popup_969712e210ee1490e65060f538304d5c)
+        ;
+
+        
+    
+    
+            var circle_marker_46a6d746943acdf8df83341f81e5bc9c = L.circleMarker(
+                [36.638392, 127.6961188],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_4634272f8b06c857eee56db8e58e3945 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d13c5c56adb78e10788693a68038a47d = $(`<div id="html_d13c5c56adb78e10788693a68038a47d" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Selatan)</div>`)[0];
+                popup_4634272f8b06c857eee56db8e58e3945.setContent(html_d13c5c56adb78e10788693a68038a47d);
+            
+        
+
+        circle_marker_46a6d746943acdf8df83341f81e5bc9c.bindPopup(popup_4634272f8b06c857eee56db8e58e3945)
+        ;
+
+        
+    
+    
+            var circle_marker_97fc87dc478b033e2b7d1630ae361327 = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_e6c085ff049d42d2baadbb1ced1e5d54 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a9391479b003a23573310e4e39ed30f = $(`<div id="html_0a9391479b003a23573310e4e39ed30f" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Iran)</div>`)[0];
+                popup_e6c085ff049d42d2baadbb1ced1e5d54.setContent(html_0a9391479b003a23573310e4e39ed30f);
+            
+        
+
+        circle_marker_97fc87dc478b033e2b7d1630ae361327.bindPopup(popup_e6c085ff049d42d2baadbb1ced1e5d54)
+        ;
+
+        
+    
+    
+            var circle_marker_063f3010b98b412a807edf8995a90c29 = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_cc73bb89ca81259a40da85d5e5ed5f78 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f45adff6cd4889064ae7a40e8f8b6b9d = $(`<div id="html_f45adff6cd4889064ae7a40e8f8b6b9d" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Iran)</div>`)[0];
+                popup_cc73bb89ca81259a40da85d5e5ed5f78.setContent(html_f45adff6cd4889064ae7a40e8f8b6b9d);
+            
+        
+
+        circle_marker_063f3010b98b412a807edf8995a90c29.bindPopup(popup_cc73bb89ca81259a40da85d5e5ed5f78)
+        ;
+
+        
+    
+    
+            var circle_marker_d22816d5866f761eac03d5204f1c4abb = L.circleMarker(
+                [31.0461, 34.8516],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_4270bca703a080ad74a1620fb980c093 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_49d1bae23b5944154a59747da926c140 = $(`<div id="html_49d1bae23b5944154a59747da926c140" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Israel)</div>`)[0];
+                popup_4270bca703a080ad74a1620fb980c093.setContent(html_49d1bae23b5944154a59747da926c140);
+            
+        
+
+        circle_marker_d22816d5866f761eac03d5204f1c4abb.bindPopup(popup_4270bca703a080ad74a1620fb980c093)
+        ;
+
+        
+    
+    
+            var circle_marker_4efe76a78e4a7b88a56e01c0617e9561 = L.circleMarker(
+                [26.0667, 50.5577],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_9ab1487b29c6193ef90be3b84d170404 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0cf09ebc2d6e37a15acf5982819053ca = $(`<div id="html_0cf09ebc2d6e37a15acf5982819053ca" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Bahrain)</div>`)[0];
+                popup_9ab1487b29c6193ef90be3b84d170404.setContent(html_0cf09ebc2d6e37a15acf5982819053ca);
+            
+        
+
+        circle_marker_4efe76a78e4a7b88a56e01c0617e9561.bindPopup(popup_9ab1487b29c6193ef90be3b84d170404)
+        ;
+
+        
+    
+    
+            var circle_marker_884c8fdcb0418dda9d50c2a4e37fddde = L.circleMarker(
+                [25.3548, 51.1839],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_358024aadb4549b03543d24e68bfc6c6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad99749accb4affd55f30ee7662c2b78 = $(`<div id="html_ad99749accb4affd55f30ee7662c2b78" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Qatar)</div>`)[0];
+                popup_358024aadb4549b03543d24e68bfc6c6.setContent(html_ad99749accb4affd55f30ee7662c2b78);
+            
+        
+
+        circle_marker_884c8fdcb0418dda9d50c2a4e37fddde.bindPopup(popup_358024aadb4549b03543d24e68bfc6c6)
+        ;
+
+        
+    
+    
+            var circle_marker_aa65e1c29e52cfaef229f940667ca7f1 = L.circleMarker(
+                [47.0910996, 27.472798],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_344022b906e9104a812032640a3d7c4d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5459afc10c97ca5f080b568511799955 = $(`<div id="html_5459afc10c97ca5f080b568511799955" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Nedeni)</div>`)[0];
+                popup_344022b906e9104a812032640a3d7c4d.setContent(html_5459afc10c97ca5f080b568511799955);
+            
+        
+
+        circle_marker_aa65e1c29e52cfaef229f940667ca7f1.bindPopup(popup_344022b906e9104a812032640a3d7c4d)
+        ;
+
+        
+    
+    
+            var circle_marker_ff4998d812a1b80c58b91009b4a7456a = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_93b9f6ee86400375c72063c06cd2f310 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_177790b23946e2139491a0ed5683e27d = $(`<div id="html_177790b23946e2139491a0ed5683e27d" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Iran)</div>`)[0];
+                popup_93b9f6ee86400375c72063c06cd2f310.setContent(html_177790b23946e2139491a0ed5683e27d);
+            
+        
+
+        circle_marker_ff4998d812a1b80c58b91009b4a7456a.bindPopup(popup_93b9f6ee86400375c72063c06cd2f310)
+        ;
+
+        
+    
+    
+            var circle_marker_1b29bffcc62c54a37114bc95deaf808b = L.circleMarker(
+                [31.0461, 34.8516],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_d76ec65707dc4c841c2e203f2d20fb5f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_837045cbd30c593ccfffb5de1883700a = $(`<div id="html_837045cbd30c593ccfffb5de1883700a" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Israel)</div>`)[0];
+                popup_d76ec65707dc4c841c2e203f2d20fb5f.setContent(html_837045cbd30c593ccfffb5de1883700a);
+            
+        
+
+        circle_marker_1b29bffcc62c54a37114bc95deaf808b.bindPopup(popup_d76ec65707dc4c841c2e203f2d20fb5f)
+        ;
+
+        
+    
+    
+            var circle_marker_d588306db56436ed03828e38aba6d7c6 = L.circleMarker(
+                [3.113747, 117.2463185],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_cf86703cf4ba38b7b8279d8f4a56fed6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7f951d41e284595178f2c6a866e14d44 = $(`<div id="html_7f951d41e284595178f2c6a866e14d44" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Ancam)</div>`)[0];
+                popup_cf86703cf4ba38b7b8279d8f4a56fed6.setContent(html_7f951d41e284595178f2c6a866e14d44);
+            
+        
+
+        circle_marker_d588306db56436ed03828e38aba6d7c6.bindPopup(popup_cf86703cf4ba38b7b8279d8f4a56fed6)
+        ;
+
+        
+    
+    
+            var circle_marker_e7d0b92800f3a13463aa3f72d44b0942 = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_0a5df081374ad73a87ee154504b0d895 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3f6844f3d0d833b724109cf9f990576e = $(`<div id="html_3f6844f3d0d833b724109cf9f990576e" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Iran)</div>`)[0];
+                popup_0a5df081374ad73a87ee154504b0d895.setContent(html_3f6844f3d0d833b724109cf9f990576e);
+            
+        
+
+        circle_marker_e7d0b92800f3a13463aa3f72d44b0942.bindPopup(popup_0a5df081374ad73a87ee154504b0d895)
+        ;
+
+        
+    
+    
+            var circle_marker_817c43bd417b0d971e660a3b9f5d70f2 = L.circleMarker(
+                [60.2049646, 24.6559783],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_9cfc81ad90abc18a75b914511cb74fe1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c3cafaaf1b22c009395ce8b5790f68e8 = $(`<div id="html_c3cafaaf1b22c009395ce8b5790f68e8" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Cena)</div>`)[0];
+                popup_9cfc81ad90abc18a75b914511cb74fe1.setContent(html_c3cafaaf1b22c009395ce8b5790f68e8);
+            
+        
+
+        circle_marker_817c43bd417b0d971e660a3b9f5d70f2.bindPopup(popup_9cfc81ad90abc18a75b914511cb74fe1)
+        ;
+
+        
+    
+    
+            var circle_marker_b00255339c7ff6abf7f0fdb8c089c97d = L.circleMarker(
+                [47.0910996, 27.472798],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_6a00952f06003337318bb0ea968c9b89 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f20cf16213931dc3d18b743f1f7ddef9 = $(`<div id="html_f20cf16213931dc3d18b743f1f7ddef9" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Nedeni)</div>`)[0];
+                popup_6a00952f06003337318bb0ea968c9b89.setContent(html_f20cf16213931dc3d18b743f1f7ddef9);
+            
+        
+
+        circle_marker_b00255339c7ff6abf7f0fdb8c089c97d.bindPopup(popup_6a00952f06003337318bb0ea968c9b89)
+        ;
+
+        
+    
+    
+            var circle_marker_a20d875fb2b62b5a999f2e1ae6830213 = L.circleMarker(
+                [31.0461, 34.8516],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_1c63c88b2eb5918f2b6f81d97c49f64f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7f227701dfea0739f3b908c8c3b7b5d2 = $(`<div id="html_7f227701dfea0739f3b908c8c3b7b5d2" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Israel)</div>`)[0];
+                popup_1c63c88b2eb5918f2b6f81d97c49f64f.setContent(html_7f227701dfea0739f3b908c8c3b7b5d2);
+            
+        
+
+        circle_marker_a20d875fb2b62b5a999f2e1ae6830213.bindPopup(popup_1c63c88b2eb5918f2b6f81d97c49f64f)
+        ;
+
+        
+    
+    
+            var circle_marker_5229e917e763567ad4bc71fadd4575f6 = L.circleMarker(
+                [26.0667, 50.5577],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_4c189a23a90782d2ba0bc989746f8635 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d3097fcecfbfd6cb154b25cf8c18d226 = $(`<div id="html_d3097fcecfbfd6cb154b25cf8c18d226" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Bahrain)</div>`)[0];
+                popup_4c189a23a90782d2ba0bc989746f8635.setContent(html_d3097fcecfbfd6cb154b25cf8c18d226);
+            
+        
+
+        circle_marker_5229e917e763567ad4bc71fadd4575f6.bindPopup(popup_4c189a23a90782d2ba0bc989746f8635)
+        ;
+
+        
+    
+    
+            var circle_marker_ee167ee8b43b4b7b7bc1be2f33c15dd3 = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_721fd677b6ce5394d6977f3649834b0f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b04a6a23e810eb3b9f6fdd3d8d2bf644 = $(`<div id="html_b04a6a23e810eb3b9f6fdd3d8d2bf644" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Iran)</div>`)[0];
+                popup_721fd677b6ce5394d6977f3649834b0f.setContent(html_b04a6a23e810eb3b9f6fdd3d8d2bf644);
+            
+        
+
+        circle_marker_ee167ee8b43b4b7b7bc1be2f33c15dd3.bindPopup(popup_721fd677b6ce5394d6977f3649834b0f)
+        ;
+
+        
+    
+    
+            var circle_marker_291d3662270623d08bbc050c283bc0e9 = L.circleMarker(
+                [29.3117, 47.4818],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_76db4168360cc81887d04631725c3257 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_73c5b59dd09dc63a6b4a3b3d54f23483 = $(`<div id="html_73c5b59dd09dc63a6b4a3b3d54f23483" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Kuwait)</div>`)[0];
+                popup_76db4168360cc81887d04631725c3257.setContent(html_73c5b59dd09dc63a6b4a3b3d54f23483);
+            
+        
+
+        circle_marker_291d3662270623d08bbc050c283bc0e9.bindPopup(popup_76db4168360cc81887d04631725c3257)
+        ;
+
+        
+    
+    
+            var circle_marker_42f296e7c186907a8a3cb78e71f5dc1a = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_72cbdc0ffae3e508d388eefac4b6870a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2577c79a3d87b21c95484522c7fc2633 = $(`<div id="html_2577c79a3d87b21c95484522c7fc2633" style="width: 100.0%; height: 100.0%;">military tension — severity 2.0 (Iran)</div>`)[0];
+                popup_72cbdc0ffae3e508d388eefac4b6870a.setContent(html_2577c79a3d87b21c95484522c7fc2633);
+            
+        
+
+        circle_marker_42f296e7c186907a8a3cb78e71f5dc1a.bindPopup(popup_72cbdc0ffae3e508d388eefac4b6870a)
+        ;
+
+        
+    
+    
+            var circle_marker_20ca6e544356fbebf2aafb395cc3940e = L.circleMarker(
+                [0.4664372, 9.4022009],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_29d377f72dd92f13f235b069fad6651a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67dbb75e7ff608c413e4dfc830019350 = $(`<div id="html_67dbb75e7ff608c413e4dfc830019350" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (সৌদি)</div>`)[0];
+                popup_29d377f72dd92f13f235b069fad6651a.setContent(html_67dbb75e7ff608c413e4dfc830019350);
+            
+        
+
+        circle_marker_20ca6e544356fbebf2aafb395cc3940e.bindPopup(popup_29d377f72dd92f13f235b069fad6651a)
+        ;
+
+        
+    
+    
+            var circle_marker_65d35d485d156078163091192f8a65a5 = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_81f5727e55b2d1a3df1264f63888159d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1db17d05f4a67ef7549b6e677d0bff3d = $(`<div id="html_1db17d05f4a67ef7549b6e677d0bff3d" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Iran)</div>`)[0];
+                popup_81f5727e55b2d1a3df1264f63888159d.setContent(html_1db17d05f4a67ef7549b6e677d0bff3d);
+            
+        
+
+        circle_marker_65d35d485d156078163091192f8a65a5.bindPopup(popup_81f5727e55b2d1a3df1264f63888159d)
+        ;
+
+        
+    
+    
+            var circle_marker_2180e93b77cd26444a1f26968e4250af = L.circleMarker(
+                [21.0000287, 57.0036901],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_125d760df54035ed6dff59555f4251fc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_65704e762f73ca8cb1eb10bc897aa382 = $(`<div id="html_65704e762f73ca8cb1eb10bc897aa382" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Oman)</div>`)[0];
+                popup_125d760df54035ed6dff59555f4251fc.setContent(html_65704e762f73ca8cb1eb10bc897aa382);
+            
+        
+
+        circle_marker_2180e93b77cd26444a1f26968e4250af.bindPopup(popup_125d760df54035ed6dff59555f4251fc)
+        ;
+
+        
+    
+    
+            var circle_marker_c6c048b3f0b2b0aa7774fead96adacf8 = L.circleMarker(
+                [31.1667049, 36.941628],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_0b3017e63ac99e62c0efff519f0bc817 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_204335083dd6d5b320c6e920f22adcbf = $(`<div id="html_204335083dd6d5b320c6e920f22adcbf" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Yordania)</div>`)[0];
+                popup_0b3017e63ac99e62c0efff519f0bc817.setContent(html_204335083dd6d5b320c6e920f22adcbf);
+            
+        
+
+        circle_marker_c6c048b3f0b2b0aa7774fead96adacf8.bindPopup(popup_0b3017e63ac99e62c0efff519f0bc817)
+        ;
+
+        
+    
+    
+            var circle_marker_fc16f44e0807186ed9c5c680225215c4 = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_9f5ed27134f0e3a9da6b860a62d1494d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac4530d36a7d2643cc67188e0e36425c = $(`<div id="html_ac4530d36a7d2643cc67188e0e36425c" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Iran)</div>`)[0];
+                popup_9f5ed27134f0e3a9da6b860a62d1494d.setContent(html_ac4530d36a7d2643cc67188e0e36425c);
+            
+        
+
+        circle_marker_fc16f44e0807186ed9c5c680225215c4.bindPopup(popup_9f5ed27134f0e3a9da6b860a62d1494d)
+        ;
+
+        
+    
+    
+            var circle_marker_cb0e0a63504d99ae5b78af5ac53f0b2c = L.circleMarker(
+                [25.3548, 51.1839],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_ea7c2a7073722b1ceb8d23ca0f4b194d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b6d6a58c4e7ef4052bbd9e14ef55ee31 = $(`<div id="html_b6d6a58c4e7ef4052bbd9e14ef55ee31" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Qatar)</div>`)[0];
+                popup_ea7c2a7073722b1ceb8d23ca0f4b194d.setContent(html_b6d6a58c4e7ef4052bbd9e14ef55ee31);
+            
+        
+
+        circle_marker_cb0e0a63504d99ae5b78af5ac53f0b2c.bindPopup(popup_ea7c2a7073722b1ceb8d23ca0f4b194d)
+        ;
+
+        
+    
+    
+            var circle_marker_d2cc5e7c0f6aca0f547a3b4026b02eee = L.circleMarker(
+                [35.6892523, 51.3896004],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_1e3b6d2db042028748f839ed5c665aa6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f4f7a22b1deb53eb9fa6eb8fc444041b = $(`<div id="html_f4f7a22b1deb53eb9fa6eb8fc444041b" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Թեհրանը)</div>`)[0];
+                popup_1e3b6d2db042028748f839ed5c665aa6.setContent(html_f4f7a22b1deb53eb9fa6eb8fc444041b);
+            
+        
+
+        circle_marker_d2cc5e7c0f6aca0f547a3b4026b02eee.bindPopup(popup_1e3b6d2db042028748f839ed5c665aa6)
+        ;
+
+        
+    
+    
+            var circle_marker_9e43eb654852201dafaa81300e2c9b1f = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_5e01e85f829228006d8792bc756ed585 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d69cd07333bf9f3f65adb0da1ff4c2b9 = $(`<div id="html_d69cd07333bf9f3f65adb0da1ff4c2b9" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Iran)</div>`)[0];
+                popup_5e01e85f829228006d8792bc756ed585.setContent(html_d69cd07333bf9f3f65adb0da1ff4c2b9);
+            
+        
+
+        circle_marker_9e43eb654852201dafaa81300e2c9b1f.bindPopup(popup_5e01e85f829228006d8792bc756ed585)
+        ;
+
+        
+    
+    
+            var circle_marker_ace17a0114ee44711619f9cb17fe09a6 = L.circleMarker(
+                [20.0171109, 103.378253],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_c0362768b4261c95a54049bacc1dfee2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad2dd605d764553fa4775a51d4b3aa05 = $(`<div id="html_ad2dd605d764553fa4775a51d4b3aa05" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Membalas)</div>`)[0];
+                popup_c0362768b4261c95a54049bacc1dfee2.setContent(html_ad2dd605d764553fa4775a51d4b3aa05);
+            
+        
+
+        circle_marker_ace17a0114ee44711619f9cb17fe09a6.bindPopup(popup_c0362768b4261c95a54049bacc1dfee2)
+        ;
+
+        
+    
+    
+            var circle_marker_8f3dd6a7e706fe7584206ebf5eb2bbd1 = L.circleMarker(
+                [-7.0269127, 110.408695],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_6d381ed7a3b81d2875dfe482e860d196 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_17a8c15e9ffe59b5a08283b66607c283 = $(`<div id="html_17a8c15e9ffe59b5a08283b66607c283" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Membara)</div>`)[0];
+                popup_6d381ed7a3b81d2875dfe482e860d196.setContent(html_17a8c15e9ffe59b5a08283b66607c283);
+            
+        
+
+        circle_marker_8f3dd6a7e706fe7584206ebf5eb2bbd1.bindPopup(popup_6d381ed7a3b81d2875dfe482e860d196)
+        ;
+
+        
+    
+    
+            var circle_marker_fd10e1a9659956a4fd0083d6146f40fd = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_45f2118c89e9a4be16d870cd13d4504f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_465db3964088405692ad431d277fcc55 = $(`<div id="html_465db3964088405692ad431d277fcc55" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Iran)</div>`)[0];
+                popup_45f2118c89e9a4be16d870cd13d4504f.setContent(html_465db3964088405692ad431d277fcc55);
+            
+        
+
+        circle_marker_fd10e1a9659956a4fd0083d6146f40fd.bindPopup(popup_45f2118c89e9a4be16d870cd13d4504f)
+        ;
+
+        
+    
+    
+            var circle_marker_52955ede530a693b8fb6e5974f9e0f2a = L.circleMarker(
+                [35.6892523, 51.3896004],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_2c2815e6e4600f65fd40a2c4721b031a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bf9a06d6f380138d7d3f2e0be6e013bb = $(`<div id="html_bf9a06d6f380138d7d3f2e0be6e013bb" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Teheran)</div>`)[0];
+                popup_2c2815e6e4600f65fd40a2c4721b031a.setContent(html_bf9a06d6f380138d7d3f2e0be6e013bb);
+            
+        
+
+        circle_marker_52955ede530a693b8fb6e5974f9e0f2a.bindPopup(popup_2c2815e6e4600f65fd40a2c4721b031a)
+        ;
+
+        
+    
+    
+            var circle_marker_9ca48f907f78995b4159689cd0ec3425 = L.circleMarker(
+                [33.8750629, 35.843409],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_16cdb9855b0b7242f83a1805e72a4241 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ea06337f21ecb47d602abd9901e6219e = $(`<div id="html_ea06337f21ecb47d602abd9901e6219e" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (لبنان)</div>`)[0];
+                popup_16cdb9855b0b7242f83a1805e72a4241.setContent(html_ea06337f21ecb47d602abd9901e6219e);
+            
+        
+
+        circle_marker_9ca48f907f78995b4159689cd0ec3425.bindPopup(popup_16cdb9855b0b7242f83a1805e72a4241)
+        ;
+
+        
+    
+    
+            var circle_marker_11ee9c1b8fb7501e20eddb733e035336 = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_59dcadf9919996bfc628b7924a59ef5a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_37db6775d1ad682652329c44de2393ef = $(`<div id="html_37db6775d1ad682652329c44de2393ef" style="width: 100.0%; height: 100.0%;">military tension — severity 2.0 (Iran)</div>`)[0];
+                popup_59dcadf9919996bfc628b7924a59ef5a.setContent(html_37db6775d1ad682652329c44de2393ef);
+            
+        
+
+        circle_marker_11ee9c1b8fb7501e20eddb733e035336.bindPopup(popup_59dcadf9919996bfc628b7924a59ef5a)
+        ;
+
+        
+    
+    
+            var circle_marker_f2058aab0f3aef0e675247ecd50b5a1d = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_a31bb0adb9b8c7c1e209ce388d49dbe5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_09f4f748c282bf932f817406b00c7a39 = $(`<div id="html_09f4f748c282bf932f817406b00c7a39" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Iran)</div>`)[0];
+                popup_a31bb0adb9b8c7c1e209ce388d49dbe5.setContent(html_09f4f748c282bf932f817406b00c7a39);
+            
+        
+
+        circle_marker_f2058aab0f3aef0e675247ecd50b5a1d.bindPopup(popup_a31bb0adb9b8c7c1e209ce388d49dbe5)
+        ;
+
+        
+    
+    
+            var circle_marker_71af32bd0ef44418c4fffd7806623f6e = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_4be5b38de0b081b9b119076ab96867f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b4feecb450c695c277343deea1e8ed28 = $(`<div id="html_b4feecb450c695c277343deea1e8ed28" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Iran)</div>`)[0];
+                popup_4be5b38de0b081b9b119076ab96867f3.setContent(html_b4feecb450c695c277343deea1e8ed28);
+            
+        
+
+        circle_marker_71af32bd0ef44418c4fffd7806623f6e.bindPopup(popup_4be5b38de0b081b9b119076ab96867f3)
+        ;
+
+        
+    
+    
+            var circle_marker_1b4c166ed311bc9c1ee3593f68b76c8a = L.circleMarker(
+                [34.6705941, 50.8800096],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_b6e0e8842dd743bcdfcdaf023b4a2574 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5519a9bb823ca8a09672af8a0d6ddae5 = $(`<div id="html_5519a9bb823ca8a09672af8a0d6ddae5" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (إيراني)</div>`)[0];
+                popup_b6e0e8842dd743bcdfcdaf023b4a2574.setContent(html_5519a9bb823ca8a09672af8a0d6ddae5);
+            
+        
+
+        circle_marker_1b4c166ed311bc9c1ee3593f68b76c8a.bindPopup(popup_b6e0e8842dd743bcdfcdaf023b4a2574)
+        ;
+
+        
+    
+    
+            var circle_marker_4e46954f67171eddb07b9da81e9ba41e = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_825147ca37b48546cbdbb676d7e584a4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c554ee95095b76a464b7f5bbc061260c = $(`<div id="html_c554ee95095b76a464b7f5bbc061260c" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Iran)</div>`)[0];
+                popup_825147ca37b48546cbdbb676d7e584a4.setContent(html_c554ee95095b76a464b7f5bbc061260c);
+            
+        
+
+        circle_marker_4e46954f67171eddb07b9da81e9ba41e.bindPopup(popup_825147ca37b48546cbdbb676d7e584a4)
+        ;
+
+        
+    
+    
+            var circle_marker_ebbd4479e965b6a19a2384be4a5965b9 = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_7ee6d9fdda3965927d21edc6b4509133 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_014b9fc4498f5c0fee341c64c5f5bdcb = $(`<div id="html_014b9fc4498f5c0fee341c64c5f5bdcb" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Iran)</div>`)[0];
+                popup_7ee6d9fdda3965927d21edc6b4509133.setContent(html_014b9fc4498f5c0fee341c64c5f5bdcb);
+            
+        
+
+        circle_marker_ebbd4479e965b6a19a2384be4a5965b9.bindPopup(popup_7ee6d9fdda3965927d21edc6b4509133)
+        ;
+
+        
+    
+    
+            var circle_marker_ca29bb797fe610000205c182ee5fdfd2 = L.circleMarker(
+                [29.3117, 47.4818],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_3023f6c1e19971c028522acf32a298ae = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_7304a263331129830ed2a8877b049c09 = $(`<div id="html_7304a263331129830ed2a8877b049c09" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Kuwait)</div>`)[0];
+                popup_3023f6c1e19971c028522acf32a298ae.setContent(html_7304a263331129830ed2a8877b049c09);
+            
+        
+
+        circle_marker_ca29bb797fe610000205c182ee5fdfd2.bindPopup(popup_3023f6c1e19971c028522acf32a298ae)
+        ;
+
+        
+    
+    
+            var circle_marker_69d185782caf4191a7446526bec6a4b7 = L.circleMarker(
+                [25.3548, 51.1839],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_be2830b751749ef0b416961394dfd473 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_49bdb1598151d0e364315cb79cbfafd9 = $(`<div id="html_49bdb1598151d0e364315cb79cbfafd9" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Qatar)</div>`)[0];
+                popup_be2830b751749ef0b416961394dfd473.setContent(html_49bdb1598151d0e364315cb79cbfafd9);
+            
+        
+
+        circle_marker_69d185782caf4191a7446526bec6a4b7.bindPopup(popup_be2830b751749ef0b416961394dfd473)
+        ;
+
+        
+    
+    
+            var circle_marker_e88fba705c11597263cfbb9102c163ba = L.circleMarker(
+                [-8.7367964, 115.2249756],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_6349b09521a828e4e62485be836bc10f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_da1277d328dd65a8f245e0e10baa1f7b = $(`<div id="html_da1277d328dd65a8f245e0e10baa1f7b" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Serangan)</div>`)[0];
+                popup_6349b09521a828e4e62485be836bc10f.setContent(html_da1277d328dd65a8f245e0e10baa1f7b);
+            
+        
+
+        circle_marker_e88fba705c11597263cfbb9102c163ba.bindPopup(popup_6349b09521a828e4e62485be836bc10f)
+        ;
+
+        
+    
+    
+            var circle_marker_0ecc3a625a2245c3c0bf8a2763bd6b7e = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_d41742dbf21dc67e8fc26fe96d7572f3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_620b9a3989904a0f2c411d678350e88b = $(`<div id="html_620b9a3989904a0f2c411d678350e88b" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Ancam Iran)</div>`)[0];
+                popup_d41742dbf21dc67e8fc26fe96d7572f3.setContent(html_620b9a3989904a0f2c411d678350e88b);
+            
+        
+
+        circle_marker_0ecc3a625a2245c3c0bf8a2763bd6b7e.bindPopup(popup_d41742dbf21dc67e8fc26fe96d7572f3)
+        ;
+
+        
+    
+    
+            var circle_marker_8861de49dd3a498aa4d33683d52fde91 = L.circleMarker(
+                [15.7835, -90.2308],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_2a72342f7e707e3e9f2e96a48714d9bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f510ee492b3ed40d949e3b2607f3633e = $(`<div id="html_f510ee492b3ed40d949e3b2607f3633e" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (Guatemala)</div>`)[0];
+                popup_2a72342f7e707e3e9f2e96a48714d9bf.setContent(html_f510ee492b3ed40d949e3b2607f3633e);
+            
+        
+
+        circle_marker_8861de49dd3a498aa4d33683d52fde91.bindPopup(popup_2a72342f7e707e3e9f2e96a48714d9bf)
+        ;
+
+        
+    
+    
+            var circle_marker_61bfc589811ebf253aca886a5375dcab = L.circleMarker(
+                [61.524, 105.3188],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_b29f4fd5032cf8f48e20859815586019 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6b61c1a0b1983418a6ac9b9149d211a3 = $(`<div id="html_6b61c1a0b1983418a6ac9b9149d211a3" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (Russia)</div>`)[0];
+                popup_b29f4fd5032cf8f48e20859815586019.setContent(html_6b61c1a0b1983418a6ac9b9149d211a3);
+            
+        
+
+        circle_marker_61bfc589811ebf253aca886a5375dcab.bindPopup(popup_b29f4fd5032cf8f48e20859815586019)
+        ;
+
+        
+    
+    
+            var circle_marker_4dbd7a2407ffb0854a5001f298d10910 = L.circleMarker(
+                [48.3794, 31.1656],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_bb8c39cad16097b95edd094f7352984d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d30d386f4baa35c5fbb7f1a2487312e2 = $(`<div id="html_d30d386f4baa35c5fbb7f1a2487312e2" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (Ukraine)</div>`)[0];
+                popup_bb8c39cad16097b95edd094f7352984d.setContent(html_d30d386f4baa35c5fbb7f1a2487312e2);
+            
+        
+
+        circle_marker_4dbd7a2407ffb0854a5001f298d10910.bindPopup(popup_bb8c39cad16097b95edd094f7352984d)
+        ;
+
+        
+    
+    
+            var circle_marker_b2de484e3334fc9ef4264c76e1f5407b = L.circleMarker(
+                [34.0554039, -118.442059],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_931a6eb45741c36b07a4d10796bdbe91 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2c31fb786fb21c65970cc7acd82ef0ed = $(`<div id="html_2c31fb786fb21c65970cc7acd82ef0ed" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (The Persian Gulf)</div>`)[0];
+                popup_931a6eb45741c36b07a4d10796bdbe91.setContent(html_2c31fb786fb21c65970cc7acd82ef0ed);
+            
+        
+
+        circle_marker_b2de484e3334fc9ef4264c76e1f5407b.bindPopup(popup_931a6eb45741c36b07a4d10796bdbe91)
+        ;
+
+        
+    
+    
+            var circle_marker_aca8901bf2504c2efe8b901b294b29d1 = L.circleMarker(
+                [14.5844444, 29.4917691],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_f966b7d7db6dd844f561dd5361b7e0d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0c83215401c6861956498b2adc2bff91 = $(`<div id="html_0c83215401c6861956498b2adc2bff91" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (Sudan)</div>`)[0];
+                popup_f966b7d7db6dd844f561dd5361b7e0d9.setContent(html_0c83215401c6861956498b2adc2bff91);
+            
+        
+
+        circle_marker_aca8901bf2504c2efe8b901b294b29d1.bindPopup(popup_f966b7d7db6dd844f561dd5361b7e0d9)
+        ;
+
+        
+    
+    
+            var circle_marker_876ce979b4e64ba3e0c37b6822d42cf1 = L.circleMarker(
+                [20.0171109, 103.378253],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_0927fa471cfa97e26a792332e788d111 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b3aa49953c26d1917b664bf6e75d7a2d = $(`<div id="html_b3aa49953c26d1917b664bf6e75d7a2d" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (Lake Chad Region - Nature)</div>`)[0];
+                popup_0927fa471cfa97e26a792332e788d111.setContent(html_b3aa49953c26d1917b664bf6e75d7a2d);
+            
+        
+
+        circle_marker_876ce979b4e64ba3e0c37b6822d42cf1.bindPopup(popup_0927fa471cfa97e26a792332e788d111)
+        ;
+
+        
+    
+    
+            var circle_marker_87e69cc9a0b6a3e7353342ae93c24947 = L.circleMarker(
+                [15.7835, -90.2308],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_7f2e9f71fe71bc8ebdad16e739b1c031 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e6e5c385ebaef84bf06b3aab7a8b3d06 = $(`<div id="html_e6e5c385ebaef84bf06b3aab7a8b3d06" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (Guatemala)</div>`)[0];
+                popup_7f2e9f71fe71bc8ebdad16e739b1c031.setContent(html_e6e5c385ebaef84bf06b3aab7a8b3d06);
+            
+        
+
+        circle_marker_87e69cc9a0b6a3e7353342ae93c24947.bindPopup(popup_7f2e9f71fe71bc8ebdad16e739b1c031)
+        ;
+
+        
+    
+    
+            var circle_marker_5e1dfd1b60e4f943a1fe2a4486f4d295 = L.circleMarker(
+                [16.3700359, -2.2900239],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_4a5967619b7e606c046c96a55fa6dfab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_26ac540d4504269321567c8a350e0257 = $(`<div id="html_26ac540d4504269321567c8a350e0257" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (Mali)</div>`)[0];
+                popup_4a5967619b7e606c046c96a55fa6dfab.setContent(html_26ac540d4504269321567c8a350e0257);
+            
+        
+
+        circle_marker_5e1dfd1b60e4f943a1fe2a4486f4d295.bindPopup(popup_4a5967619b7e606c046c96a55fa6dfab)
+        ;
+
+        
+    
+    
+            var circle_marker_2a1ad1388c013f55a81fd1014d6465b8 = L.circleMarker(
+                [15.7835, -90.2308],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_49a8071f424c17f0ccdf9b6d24986f07 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3d16c1e354f4b77440e9ed0a4610bffc = $(`<div id="html_3d16c1e354f4b77440e9ed0a4610bffc" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (Guatemala)</div>`)[0];
+                popup_49a8071f424c17f0ccdf9b6d24986f07.setContent(html_3d16c1e354f4b77440e9ed0a4610bffc);
+            
+        
+
+        circle_marker_2a1ad1388c013f55a81fd1014d6465b8.bindPopup(popup_49a8071f424c17f0ccdf9b6d24986f07)
+        ;
+
+        
+    
+    
+            var circle_marker_9cfe3ff6123f41aa0de8e86279cbcb4b = L.circleMarker(
+                [34.5412252, 108.9237067],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_b330bc987bed1a6ae414ebc642d5583c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_49f9260a4649ed295e397cb9cb84f5a0 = $(`<div id="html_49f9260a4649ed295e397cb9cb84f5a0" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (China)</div>`)[0];
+                popup_b330bc987bed1a6ae414ebc642d5583c.setContent(html_49f9260a4649ed295e397cb9cb84f5a0);
+            
+        
+
+        circle_marker_9cfe3ff6123f41aa0de8e86279cbcb4b.bindPopup(popup_b330bc987bed1a6ae414ebc642d5583c)
+        ;
+
+        
+    
+    
+            var circle_marker_3aba6dc6a808c25e81ca7330de86922e = L.circleMarker(
+                [51.1834695, -0.8607232],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_166fd8a44e9165f6149379668f2d81d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_07523ca2059128e2e9134a30c6a5f258 = $(`<div id="html_07523ca2059128e2e9134a30c6a5f258" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (Historic First)</div>`)[0];
+                popup_166fd8a44e9165f6149379668f2d81d5.setContent(html_07523ca2059128e2e9134a30c6a5f258);
+            
+        
+
+        circle_marker_3aba6dc6a808c25e81ca7330de86922e.bindPopup(popup_166fd8a44e9165f6149379668f2d81d5)
+        ;
+
+        
+    
+    
+            var circle_marker_6672e15efe8424d15413c4126e3f4f53 = L.circleMarker(
+                [54.7023545, -3.2765753],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_dea6720bdbec0b51df662848dfe95476 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6f27fc515973650443ae61c0bb8eca7d = $(`<div id="html_6f27fc515973650443ae61c0bb8eca7d" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (Uk)</div>`)[0];
+                popup_dea6720bdbec0b51df662848dfe95476.setContent(html_6f27fc515973650443ae61c0bb8eca7d);
+            
+        
+
+        circle_marker_6672e15efe8424d15413c4126e3f4f53.bindPopup(popup_dea6720bdbec0b51df662848dfe95476)
+        ;
+
+        
+    
+    
+            var circle_marker_212f5956a282613666cc21c583fa6dde = L.circleMarker(
+                [48.3794, 31.1656],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_5fb9a43fe1da019f25d5042c7bee2415 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d8e7a199d305b15d972e36a191f4411c = $(`<div id="html_d8e7a199d305b15d972e36a191f4411c" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (Ukraine)</div>`)[0];
+                popup_5fb9a43fe1da019f25d5042c7bee2415.setContent(html_d8e7a199d305b15d972e36a191f4411c);
+            
+        
+
+        circle_marker_212f5956a282613666cc21c583fa6dde.bindPopup(popup_5fb9a43fe1da019f25d5042c7bee2415)
+        ;
+
+        
+    
+    
+            var circle_marker_e54e6186d4b48cc39a510854ff40be8d = L.circleMarker(
+                [15.7835, -90.2308],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_fe23bd7565c300d7cef82f40b1dc29b3 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae47c662c43711272a6da4e79f731f18 = $(`<div id="html_ae47c662c43711272a6da4e79f731f18" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (Guatemala)</div>`)[0];
+                popup_fe23bd7565c300d7cef82f40b1dc29b3.setContent(html_ae47c662c43711272a6da4e79f731f18);
+            
+        
+
+        circle_marker_e54e6186d4b48cc39a510854ff40be8d.bindPopup(popup_fe23bd7565c300d7cef82f40b1dc29b3)
+        ;
+
+        
+    
+    
+            var circle_marker_d6daba9d08135c121a88e9f852c4cc4f = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_7d1718f61f8c2d1e62c0215afebd714b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cd3a02fc9c312c21c6a955323e143c10 = $(`<div id="html_cd3a02fc9c312c21c6a955323e143c10" style="width: 100.0%; height: 100.0%;">armed conflict — severity 2.0 (Iran)</div>`)[0];
+                popup_7d1718f61f8c2d1e62c0215afebd714b.setContent(html_cd3a02fc9c312c21c6a955323e143c10);
+            
+        
+
+        circle_marker_d6daba9d08135c121a88e9f852c4cc4f.bindPopup(popup_7d1718f61f8c2d1e62c0215afebd714b)
+        ;
+
+        
+    
+    
+            var circle_marker_9508844c81c9e91dc7793f1a4923a141 = L.circleMarker(
+                [19.1399952, -72.3570972],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_c4194b6a0a178dac2fde456196f78051 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d7e8002722eaca8808cd95503f914f65 = $(`<div id="html_d7e8002722eaca8808cd95503f914f65" style="width: 100.0%; height: 100.0%;">armed conflict — severity 1.0 (Haiti)</div>`)[0];
+                popup_c4194b6a0a178dac2fde456196f78051.setContent(html_d7e8002722eaca8808cd95503f914f65);
+            
+        
+
+        circle_marker_9508844c81c9e91dc7793f1a4923a141.bindPopup(popup_c4194b6a0a178dac2fde456196f78051)
+        ;
+
+        
+    
+    
+            var circle_marker_09400e3f9857e5fb1ec15cc6b55fbf30 = L.circleMarker(
+                [-2.4833826, 117.8902853],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_004def89ab65245f6d453c12349d4f60 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cfd887e569e7dd164377b6609bc69a88 = $(`<div id="html_cfd887e569e7dd164377b6609bc69a88" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (Indonesia)</div>`)[0];
+                popup_004def89ab65245f6d453c12349d4f60.setContent(html_cfd887e569e7dd164377b6609bc69a88);
+            
+        
+
+        circle_marker_09400e3f9857e5fb1ec15cc6b55fbf30.bindPopup(popup_004def89ab65245f6d453c12349d4f60)
+        ;
+
+        
+    
+    
+            var circle_marker_b2be46fad1a9f4a5fe957d9553184059 = L.circleMarker(
+                [32.4279, 53.688],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_473bfba981dc46e2b396594c533831e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a9367fc8a00692182774cb40e1cc1eff = $(`<div id="html_a9367fc8a00692182774cb40e1cc1eff" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (Iran)</div>`)[0];
+                popup_473bfba981dc46e2b396594c533831e8.setContent(html_a9367fc8a00692182774cb40e1cc1eff);
+            
+        
+
+        circle_marker_b2be46fad1a9f4a5fe957d9553184059.bindPopup(popup_473bfba981dc46e2b396594c533831e8)
+        ;
+
+        
+    
+    
+            var circle_marker_4e12170b20d0a73955e15fa662bf2c33 = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_95b04b875b3cc4421f94be91460782cf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cb4b437d377265f56e560ed7ffb53243 = $(`<div id="html_cb4b437d377265f56e560ed7ffb53243" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_95b04b875b3cc4421f94be91460782cf.setContent(html_cb4b437d377265f56e560ed7ffb53243);
+            
+        
+
+        circle_marker_4e12170b20d0a73955e15fa662bf2c33.bindPopup(popup_95b04b875b3cc4421f94be91460782cf)
+        ;
+
+        
+    
+    
+            var circle_marker_21e3ac8c1050b7dacfb2de51e0613895 = L.circleMarker(
+                [44.5405047, -99.0053027],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_2fe86f3b0a6f8d9c460fd42bdca4d88a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8eceeb16138ef0b5b4a43a615b1f5b12 = $(`<div id="html_8eceeb16138ef0b5b4a43a615b1f5b12" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (Hand)</div>`)[0];
+                popup_2fe86f3b0a6f8d9c460fd42bdca4d88a.setContent(html_8eceeb16138ef0b5b4a43a615b1f5b12);
+            
+        
+
+        circle_marker_21e3ac8c1050b7dacfb2de51e0613895.bindPopup(popup_2fe86f3b0a6f8d9c460fd42bdca4d88a)
+        ;
+
+        
+    
+    
+            var circle_marker_014739a1de25eb20b6525e917e33c5a4 = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_a9ca29b4f83633fa0f2c951e529e6559 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0c1550582c46bf82d4b6a13049b5bfb4 = $(`<div id="html_0c1550582c46bf82d4b6a13049b5bfb4" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_a9ca29b4f83633fa0f2c951e529e6559.setContent(html_0c1550582c46bf82d4b6a13049b5bfb4);
+            
+        
+
+        circle_marker_014739a1de25eb20b6525e917e33c5a4.bindPopup(popup_a9ca29b4f83633fa0f2c951e529e6559)
+        ;
+
+        
+    
+    
+            var circle_marker_71e0caa61c7ceb1974eeffe0bd7aef2c = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_e7a409ecce3941b4e9086c893d479c7a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c21ac4ca7855282defc5c8444ac3fc9c = $(`<div id="html_c21ac4ca7855282defc5c8444ac3fc9c" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_e7a409ecce3941b4e9086c893d479c7a.setContent(html_c21ac4ca7855282defc5c8444ac3fc9c);
+            
+        
+
+        circle_marker_71e0caa61c7ceb1974eeffe0bd7aef2c.bindPopup(popup_e7a409ecce3941b4e9086c893d479c7a)
+        ;
+
+        
+    
+    
+            var circle_marker_d728c3f9a5625407750a8fb5aff8c389 = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_ada221dd9d46ca370c4aa9ee81c76ca1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c8e77a8f5de84bc44f0236af7d740d86 = $(`<div id="html_c8e77a8f5de84bc44f0236af7d740d86" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_ada221dd9d46ca370c4aa9ee81c76ca1.setContent(html_c8e77a8f5de84bc44f0236af7d740d86);
+            
+        
+
+        circle_marker_d728c3f9a5625407750a8fb5aff8c389.bindPopup(popup_ada221dd9d46ca370c4aa9ee81c76ca1)
+        ;
+
+        
+    
+    
+            var circle_marker_4b173bbc41b10e5cf292db88b02ab923 = L.circleMarker(
+                [51.2086975, 89.2343748],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_5b8da522da71880579279cb9b0ba409d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2288c3c6c93de043d9d805b3fa671d9 = $(`<div id="html_f2288c3c6c93de043d9d805b3fa671d9" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (Asia)</div>`)[0];
+                popup_5b8da522da71880579279cb9b0ba409d.setContent(html_f2288c3c6c93de043d9d805b3fa671d9);
+            
+        
+
+        circle_marker_4b173bbc41b10e5cf292db88b02ab923.bindPopup(popup_5b8da522da71880579279cb9b0ba409d)
+        ;
+
+        
+    
+    
+            var circle_marker_c701b97f9c06b9f6c7d4148484e756c9 = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_b413329ac17392fbbfa186b6a0061e65 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_831d73582a8378157377c243787c63b5 = $(`<div id="html_831d73582a8378157377c243787c63b5" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_b413329ac17392fbbfa186b6a0061e65.setContent(html_831d73582a8378157377c243787c63b5);
+            
+        
+
+        circle_marker_c701b97f9c06b9f6c7d4148484e756c9.bindPopup(popup_b413329ac17392fbbfa186b6a0061e65)
+        ;
+
+        
+    
+    
+            var circle_marker_ac351e4bbbbf90436339a052d0352017 = L.circleMarker(
+                [38.424604, 21.0213306],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_1854b24124955555f7e50f65128622ab = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_75d632a7d6b1b2933354d2d79669225e = $(`<div id="html_75d632a7d6b1b2933354d2d79669225e" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (Modi)</div>`)[0];
+                popup_1854b24124955555f7e50f65128622ab.setContent(html_75d632a7d6b1b2933354d2d79669225e);
+            
+        
+
+        circle_marker_ac351e4bbbbf90436339a052d0352017.bindPopup(popup_1854b24124955555f7e50f65128622ab)
+        ;
+
+        
+    
+    
+            var circle_marker_7828394d29b7a3e3c0c787dc9e8ff9d1 = L.circleMarker(
+                [29.7589382, -95.3676974],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_5e4e5ec68f4d8002a442af75ce9ceb83 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f57bad9718f0d030f6f13ab1059dab65 = $(`<div id="html_f57bad9718f0d030f6f13ab1059dab65" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (Houston)</div>`)[0];
+                popup_5e4e5ec68f4d8002a442af75ce9ceb83.setContent(html_f57bad9718f0d030f6f13ab1059dab65);
+            
+        
+
+        circle_marker_7828394d29b7a3e3c0c787dc9e8ff9d1.bindPopup(popup_5e4e5ec68f4d8002a442af75ce9ceb83)
+        ;
+
+        
+    
+    
+            var circle_marker_a68220d985d3987cfbd84a05ef99581b = L.circleMarker(
+                [38.8950982, -77.0363849],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_0842d86c5e6bc205d96cf2aad8751834 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ac62a58544fc0a67734ee4f155a82eb7 = $(`<div id="html_ac62a58544fc0a67734ee4f155a82eb7" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (Washington)</div>`)[0];
+                popup_0842d86c5e6bc205d96cf2aad8751834.setContent(html_ac62a58544fc0a67734ee4f155a82eb7);
+            
+        
+
+        circle_marker_a68220d985d3987cfbd84a05ef99581b.bindPopup(popup_0842d86c5e6bc205d96cf2aad8751834)
+        ;
+
+        
+    
+    
+            var circle_marker_7dbba6f11626e8dc754e1ab1bb788907 = L.circleMarker(
+                [44.4308975, -89.6884637],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_79c5a36b67c29573d4826ae1680a0121 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_b253bd8f09b05213b8c935473339029b = $(`<div id="html_b253bd8f09b05213b8c935473339029b" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 1.0 (Wisconsin)</div>`)[0];
+                popup_79c5a36b67c29573d4826ae1680a0121.setContent(html_b253bd8f09b05213b8c935473339029b);
+            
+        
+
+        circle_marker_7dbba6f11626e8dc754e1ab1bb788907.bindPopup(popup_79c5a36b67c29573d4826ae1680a0121)
+        ;
+
+        
+    
+    
+            var circle_marker_d450b47d680525fe5029eb316b8e4cc5 = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_364f97c1e093809cb1ba83eb368ad832 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_985bbcfb0e6ebc907b133d732debd9ff = $(`<div id="html_985bbcfb0e6ebc907b133d732debd9ff" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_364f97c1e093809cb1ba83eb368ad832.setContent(html_985bbcfb0e6ebc907b133d732debd9ff);
+            
+        
+
+        circle_marker_d450b47d680525fe5029eb316b8e4cc5.bindPopup(popup_364f97c1e093809cb1ba83eb368ad832)
+        ;
+
+        
+    
+    
+            var circle_marker_016271bbd67ed3751fa13ebc39a80f51 = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_941a01825b6a8bc8111fdd18c4ffb6bb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_40083e1a24617bff48345442d3ab053d = $(`<div id="html_40083e1a24617bff48345442d3ab053d" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_941a01825b6a8bc8111fdd18c4ffb6bb.setContent(html_40083e1a24617bff48345442d3ab053d);
+            
+        
+
+        circle_marker_016271bbd67ed3751fa13ebc39a80f51.bindPopup(popup_941a01825b6a8bc8111fdd18c4ffb6bb)
+        ;
+
+        
+    
+    
+            var circle_marker_97affe8867fcd5b3ab4b0e1112864828 = L.circleMarker(
+                [34.5802074, -105.996047],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_e5d69c49426198a2108e24fc90d48c34 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6be6ff67d1d497216d1ec7a2878f5358 = $(`<div id="html_6be6ff67d1d497216d1ec7a2878f5358" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (New Mexico)</div>`)[0];
+                popup_e5d69c49426198a2108e24fc90d48c34.setContent(html_6be6ff67d1d497216d1ec7a2878f5358);
+            
+        
+
+        circle_marker_97affe8867fcd5b3ab4b0e1112864828.bindPopup(popup_e5d69c49426198a2108e24fc90d48c34)
+        ;
+
+        
+    
+    
+            var circle_marker_0f64c261459176883e6447ecd91b6ac9 = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_d967013f344051ba837fdc052dd4c5fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_67d6da9fb01dd8be11a2cc24086d0a80 = $(`<div id="html_67d6da9fb01dd8be11a2cc24086d0a80" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_d967013f344051ba837fdc052dd4c5fb.setContent(html_67d6da9fb01dd8be11a2cc24086d0a80);
+            
+        
+
+        circle_marker_0f64c261459176883e6447ecd91b6ac9.bindPopup(popup_d967013f344051ba837fdc052dd4c5fb)
+        ;
+
+        
+    
+    
+            var circle_marker_01f66ac04aa2efa2dba306b78e5846b6 = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_37e5a863baaca04c21563442cf7475af = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d6a4f6092d688369d9843338b5dd063a = $(`<div id="html_d6a4f6092d688369d9843338b5dd063a" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_37e5a863baaca04c21563442cf7475af.setContent(html_d6a4f6092d688369d9843338b5dd063a);
+            
+        
+
+        circle_marker_01f66ac04aa2efa2dba306b78e5846b6.bindPopup(popup_37e5a863baaca04c21563442cf7475af)
+        ;
+
+        
+    
+    
+            var circle_marker_ea65aa57bb0282a28915974a3b5a9586 = L.circleMarker(
+                [41.8755616, -87.6244212],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_58d3c42d60ea444c68a093de6e5d54fb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1db1aef0c0d240b2d860157e340e363c = $(`<div id="html_1db1aef0c0d240b2d860157e340e363c" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (Chicago)</div>`)[0];
+                popup_58d3c42d60ea444c68a093de6e5d54fb.setContent(html_1db1aef0c0d240b2d860157e340e363c);
+            
+        
+
+        circle_marker_ea65aa57bb0282a28915974a3b5a9586.bindPopup(popup_58d3c42d60ea444c68a093de6e5d54fb)
+        ;
+
+        
+    
+    
+            var circle_marker_0cdacf867196f95912fcb0e9eda6c40a = L.circleMarker(
+                [32.7884363, -79.9399309],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_7f09257a43a4fd1d39938f09bcf82464 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cba7ab437679388aaf036b72a5b1f5f1 = $(`<div id="html_cba7ab437679388aaf036b72a5b1f5f1" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (Charleston)</div>`)[0];
+                popup_7f09257a43a4fd1d39938f09bcf82464.setContent(html_cba7ab437679388aaf036b72a5b1f5f1);
+            
+        
+
+        circle_marker_0cdacf867196f95912fcb0e9eda6c40a.bindPopup(popup_7f09257a43a4fd1d39938f09bcf82464)
+        ;
+
+        
+    
+    
+            var circle_marker_a7d485778946eb1df8c640b2ec702418 = L.circleMarker(
+                [28.6138954, 77.2090057],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_f4ac85f81ace4f2a933e27af7265f5f5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_604486e46ae369c69d4459416cfa8b28 = $(`<div id="html_604486e46ae369c69d4459416cfa8b28" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (Delhi)</div>`)[0];
+                popup_f4ac85f81ace4f2a933e27af7265f5f5.setContent(html_604486e46ae369c69d4459416cfa8b28);
+            
+        
+
+        circle_marker_a7d485778946eb1df8c640b2ec702418.bindPopup(popup_f4ac85f81ace4f2a933e27af7265f5f5)
+        ;
+
+        
+    
+    
+            var circle_marker_488b2b329ae0391592bcad83d1f7d3a2 = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_cf65bc72333a9e69ff39d6f333ec53d7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_47f2a85f140a93ba31eca3be482a2f2b = $(`<div id="html_47f2a85f140a93ba31eca3be482a2f2b" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_cf65bc72333a9e69ff39d6f333ec53d7.setContent(html_47f2a85f140a93ba31eca3be482a2f2b);
+            
+        
+
+        circle_marker_488b2b329ae0391592bcad83d1f7d3a2.bindPopup(popup_cf65bc72333a9e69ff39d6f333ec53d7)
+        ;
+
+        
+    
+    
+            var circle_marker_a451674c80af9ee419f926d6f241a0e6 = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_e115ed4f990030a40e401221eb11d20a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a4b281ffe27908826fccca81bf3291a4 = $(`<div id="html_a4b281ffe27908826fccca81bf3291a4" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_e115ed4f990030a40e401221eb11d20a.setContent(html_a4b281ffe27908826fccca81bf3291a4);
+            
+        
+
+        circle_marker_a451674c80af9ee419f926d6f241a0e6.bindPopup(popup_e115ed4f990030a40e401221eb11d20a)
+        ;
+
+        
+    
+    
+            var circle_marker_33a8930f2545969b8589345b93bc55cb = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_7698337a46569b717aff301e716cf44c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9af4f4b7cc6dd64cc965df5e6266d870 = $(`<div id="html_9af4f4b7cc6dd64cc965df5e6266d870" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 1.0 (India)</div>`)[0];
+                popup_7698337a46569b717aff301e716cf44c.setContent(html_9af4f4b7cc6dd64cc965df5e6266d870);
+            
+        
+
+        circle_marker_33a8930f2545969b8589345b93bc55cb.bindPopup(popup_7698337a46569b717aff301e716cf44c)
+        ;
+
+        
+    
+    
+            var circle_marker_81946c429982cc1331b7eff08607f0ff = L.circleMarker(
+                [33.7326257, 77.1868783],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_2c04ea5944e008c1241766b7397ac33a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_295b0b40ff3d9e6f8fe00bbca0da338f = $(`<div id="html_295b0b40ff3d9e6f8fe00bbca0da338f" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 1.0 (Wangchuk)</div>`)[0];
+                popup_2c04ea5944e008c1241766b7397ac33a.setContent(html_295b0b40ff3d9e6f8fe00bbca0da338f);
+            
+        
+
+        circle_marker_81946c429982cc1331b7eff08607f0ff.bindPopup(popup_2c04ea5944e008c1241766b7397ac33a)
+        ;
+
+        
+    
+    
+            var circle_marker_128900019b3f228f158c53d904135fb0 = L.circleMarker(
+                [38.424604, 21.0213306],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_6c9a7cc92c3a976924bf3c6440cba757 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_66b260899ed0df92355adefbdcfe5bb7 = $(`<div id="html_66b260899ed0df92355adefbdcfe5bb7" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (Modi)</div>`)[0];
+                popup_6c9a7cc92c3a976924bf3c6440cba757.setContent(html_66b260899ed0df92355adefbdcfe5bb7);
+            
+        
+
+        circle_marker_128900019b3f228f158c53d904135fb0.bindPopup(popup_6c9a7cc92c3a976924bf3c6440cba757)
+        ;
+
+        
+    
+    
+            var circle_marker_25d7e16066c905d94d6cbfdbbe57df0c = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_aea23d2bf2b9b2009bf881e789f3ceba = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e125bf169b60deadb1ecae80e51678e3 = $(`<div id="html_e125bf169b60deadb1ecae80e51678e3" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_aea23d2bf2b9b2009bf881e789f3ceba.setContent(html_e125bf169b60deadb1ecae80e51678e3);
+            
+        
+
+        circle_marker_25d7e16066c905d94d6cbfdbbe57df0c.bindPopup(popup_aea23d2bf2b9b2009bf881e789f3ceba)
+        ;
+
+        
+    
+    
+            var circle_marker_798e9c93b45f1a89241420085e125afc = L.circleMarker(
+                [41.8755616, -87.6244212],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_ac3af28be934b4686c10f985f9231509 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_442b64bc2722d1a17b80a6d5a64778d4 = $(`<div id="html_442b64bc2722d1a17b80a6d5a64778d4" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (Chicago)</div>`)[0];
+                popup_ac3af28be934b4686c10f985f9231509.setContent(html_442b64bc2722d1a17b80a6d5a64778d4);
+            
+        
+
+        circle_marker_798e9c93b45f1a89241420085e125afc.bindPopup(popup_ac3af28be934b4686c10f985f9231509)
+        ;
+
+        
+    
+    
+            var circle_marker_80bf7839a8a80b93ccda9e07326acc6d = L.circleMarker(
+                [37.0902, -95.7129],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_8e9a2be349cd47fe59e22e1269fec6ee = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9f4b43dc718785b9c819ffa45740bfce = $(`<div id="html_9f4b43dc718785b9c819ffa45740bfce" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 1.0 (Us)</div>`)[0];
+                popup_8e9a2be349cd47fe59e22e1269fec6ee.setContent(html_9f4b43dc718785b9c819ffa45740bfce);
+            
+        
+
+        circle_marker_80bf7839a8a80b93ccda9e07326acc6d.bindPopup(popup_8e9a2be349cd47fe59e22e1269fec6ee)
+        ;
+
+        
+    
+    
+            var circle_marker_aeb259f230cc5846596da9d4584f1539 = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_32510b20b298fb8496765c24ceb6e339 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d88eb6f536cb88fc47732684cf7847fd = $(`<div id="html_d88eb6f536cb88fc47732684cf7847fd" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_32510b20b298fb8496765c24ceb6e339.setContent(html_d88eb6f536cb88fc47732684cf7847fd);
+            
+        
+
+        circle_marker_aeb259f230cc5846596da9d4584f1539.bindPopup(popup_32510b20b298fb8496765c24ceb6e339)
+        ;
+
+        
+    
+    
+            var circle_marker_1b59a5dd65b3ded39a0b6e5399e2f7a1 = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_d63e5a69d8c1dec06fcdf78ed38b27f0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_16d5a33e04bab45709b7569c8e2287e8 = $(`<div id="html_16d5a33e04bab45709b7569c8e2287e8" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_d63e5a69d8c1dec06fcdf78ed38b27f0.setContent(html_16d5a33e04bab45709b7569c8e2287e8);
+            
+        
+
+        circle_marker_1b59a5dd65b3ded39a0b6e5399e2f7a1.bindPopup(popup_d63e5a69d8c1dec06fcdf78ed38b27f0)
+        ;
+
+        
+    
+    
+            var circle_marker_73eebb66193840bd061500abd4fca7de = L.circleMarker(
+                [20.5937, 78.9629],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_0953fab3bc95b65527080ece1963297b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_223b7acc8df74e29c5b7a4c3c82300b7 = $(`<div id="html_223b7acc8df74e29c5b7a4c3c82300b7" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (India)</div>`)[0];
+                popup_0953fab3bc95b65527080ece1963297b.setContent(html_223b7acc8df74e29c5b7a4c3c82300b7);
+            
+        
+
+        circle_marker_73eebb66193840bd061500abd4fca7de.bindPopup(popup_0953fab3bc95b65527080ece1963297b)
+        ;
+
+        
+    
+    
+            var circle_marker_940b1e1b4d3e14e0c50fc9e67987ba3e = L.circleMarker(
+                [38.8693955, -77.0258443],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_0db60b40aec9df1c015af7a83fc415d5 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e0c5fb542f6b9ad884539bc767141150 = $(`<div id="html_e0c5fb542f6b9ad884539bc767141150" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (East Potomac Park)</div>`)[0];
+                popup_0db60b40aec9df1c015af7a83fc415d5.setContent(html_e0c5fb542f6b9ad884539bc767141150);
+            
+        
+
+        circle_marker_940b1e1b4d3e14e0c50fc9e67987ba3e.bindPopup(popup_0db60b40aec9df1c015af7a83fc415d5)
+        ;
+
+        
+    
+    
+            var circle_marker_77cbaf0341b1764a060f824998306945 = L.circleMarker(
+                [38.8950982, -77.0363849],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_08656058cf4e95f824d5b37993f1282a = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3292d4f3f788501eb26d1e38c9658b87 = $(`<div id="html_3292d4f3f788501eb26d1e38c9658b87" style="width: 100.0%; height: 100.0%;">protest OR riot — severity 2.0 (Washington)</div>`)[0];
+                popup_08656058cf4e95f824d5b37993f1282a.setContent(html_3292d4f3f788501eb26d1e38c9658b87);
+            
+        
+
+        circle_marker_77cbaf0341b1764a060f824998306945.bindPopup(popup_08656058cf4e95f824d5b37993f1282a)
+        ;
+
+        
+    
+    
+            var circle_marker_dd3312df5649ba045777d661ca39ad56 = L.circleMarker(
+                [47.654857, -116.7162916],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_5470a5bb91e67c6dc7bf200d71591768 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bc12a80e009473eff31c50e60b8c71d2 = $(`<div id="html_bc12a80e009473eff31c50e60b8c71d2" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Kootenai County)</div>`)[0];
+                popup_5470a5bb91e67c6dc7bf200d71591768.setContent(html_bc12a80e009473eff31c50e60b8c71d2);
+            
+        
+
+        circle_marker_dd3312df5649ba045777d661ca39ad56.bindPopup(popup_5470a5bb91e67c6dc7bf200d71591768)
+        ;
+
+        
+    
+    
+            var circle_marker_ff85e2ff18d03a8733dbcf989cf026a7 = L.circleMarker(
+                [39.5162401, -76.9382069],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_58a12370db78da685c24fc1055f94942 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d17d832489a7209880f20df7e357e7a8 = $(`<div id="html_d17d832489a7209880f20df7e357e7a8" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Maryland)</div>`)[0];
+                popup_58a12370db78da685c24fc1055f94942.setContent(html_d17d832489a7209880f20df7e357e7a8);
+            
+        
+
+        circle_marker_ff85e2ff18d03a8733dbcf989cf026a7.bindPopup(popup_58a12370db78da685c24fc1055f94942)
+        ;
+
+        
+    
+    
+            var circle_marker_1bfc00dbfa585dad1db49ee0a2ec90b6 = L.circleMarker(
+                [42.3788774, -72.032366],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_088e21ee46491959d58a312684059eb9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_54635cc6afdebdd33c08bd8fff46586b = $(`<div id="html_54635cc6afdebdd33c08bd8fff46586b" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Massachusetts)</div>`)[0];
+                popup_088e21ee46491959d58a312684059eb9.setContent(html_54635cc6afdebdd33c08bd8fff46586b);
+            
+        
+
+        circle_marker_1bfc00dbfa585dad1db49ee0a2ec90b6.bindPopup(popup_088e21ee46491959d58a312684059eb9)
+        ;
+
+        
+    
+    
+            var circle_marker_cdea6443920963f1345f3f3d986ef417 = L.circleMarker(
+                [40.7127281, -74.0060152],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_ec038f4fc7fff178e7dff69fea5bd72e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d12a1e69a45c4a3aae7cace1efde9038 = $(`<div id="html_d12a1e69a45c4a3aae7cace1efde9038" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (New York)</div>`)[0];
+                popup_ec038f4fc7fff178e7dff69fea5bd72e.setContent(html_d12a1e69a45c4a3aae7cace1efde9038);
+            
+        
+
+        circle_marker_cdea6443920963f1345f3f3d986ef417.bindPopup(popup_ec038f4fc7fff178e7dff69fea5bd72e)
+        ;
+
+        
+    
+    
+            var circle_marker_7444324d587f4ea836239347e809ca59 = L.circleMarker(
+                [32.7762719, -96.7968559],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_478c0860b90f08aa22b3ecafcb90a674 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2bedf2ecec845940aae4fbfef1779e51 = $(`<div id="html_2bedf2ecec845940aae4fbfef1779e51" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Dallas)</div>`)[0];
+                popup_478c0860b90f08aa22b3ecafcb90a674.setContent(html_2bedf2ecec845940aae4fbfef1779e51);
+            
+        
+
+        circle_marker_7444324d587f4ea836239347e809ca59.bindPopup(popup_478c0860b90f08aa22b3ecafcb90a674)
+        ;
+
+        
+    
+    
+            var circle_marker_392313b7a5cc917a1d38f6debfb3af7c = L.circleMarker(
+                [38.6569083, -90.3103443],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_4b7b2107d16eb924f47f6c8d52b0732d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d50db9c794458e8d817a9a1d4f15b3a4 = $(`<div id="html_d50db9c794458e8d817a9a1d4f15b3a4" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (University City)</div>`)[0];
+                popup_4b7b2107d16eb924f47f6c8d52b0732d.setContent(html_d50db9c794458e8d817a9a1d4f15b3a4);
+            
+        
+
+        circle_marker_392313b7a5cc917a1d38f6debfb3af7c.bindPopup(popup_4b7b2107d16eb924f47f6c8d52b0732d)
+        ;
+
+        
+    
+    
+            var circle_marker_062705e4252d6a8b3a3bbd3fb352cc31 = L.circleMarker(
+                [37.2435967, -97.4792142],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_9d7d58b44a6834f09f50f04162dfc0d9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5a15d464c655a6b575dfcde9497d1b13 = $(`<div id="html_5a15d464c655a6b575dfcde9497d1b13" style="width: 100.0%; height: 100.0%;">cyberattack — severity 2.5 (Sumner County -)</div>`)[0];
+                popup_9d7d58b44a6834f09f50f04162dfc0d9.setContent(html_5a15d464c655a6b575dfcde9497d1b13);
+            
+        
+
+        circle_marker_062705e4252d6a8b3a3bbd3fb352cc31.bindPopup(popup_9d7d58b44a6834f09f50f04162dfc0d9)
+        ;
+
+        
+    
+    
+            var circle_marker_c4699fc59d0cadb1277597f4cacf7d9e = L.circleMarker(
+                [54.7023545, -3.2765753],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_488fa89a40ace943b7d5a65653444e22 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d1564daf081102abae44ee812e64958 = $(`<div id="html_8d1564daf081102abae44ee812e64958" style="width: 100.0%; height: 100.0%;">military tension — severity 1.0 (Mới)</div>`)[0];
+                popup_488fa89a40ace943b7d5a65653444e22.setContent(html_8d1564daf081102abae44ee812e64958);
+            
+        
+
+        circle_marker_c4699fc59d0cadb1277597f4cacf7d9e.bindPopup(popup_488fa89a40ace943b7d5a65653444e22)
+        ;
+
+        
+    
+    
+            var circle_marker_fed9b5ff508fcafd330c8742953f9d51 = L.circleMarker(
+                [53.7609, -98.8139],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 5.25, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_fe3acdfb6b3b680100d5f0f3e0ae21a0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ca59ae0b0bc38ff53a6d97ef6ec00e36 = $(`<div id="html_ca59ae0b0bc38ff53a6d97ef6ec00e36" style="width: 100.0%; height: 100.0%;">cyberattack — severity 3.5 (Manitoba)</div>`)[0];
+                popup_fe3acdfb6b3b680100d5f0f3e0ae21a0.setContent(html_ca59ae0b0bc38ff53a6d97ef6ec00e36);
+            
+        
+
+        circle_marker_fed9b5ff508fcafd330c8742953f9d51.bindPopup(popup_fe3acdfb6b3b680100d5f0f3e0ae21a0)
+        ;
+
+        
+    
+    
+            var circle_marker_d1adabcdcb795622e4c11cc27968847d = L.circleMarker(
+                [33.8750629, 35.843409],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.6, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 4.0, "stroke": true, "weight": 3}
+            ).addTo(map_08e318dac1df6994adca85dc57a9c5c7);
+        
+    
+        var popup_ccf37cf9cb3d437485edab0f3b9350de = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_45e37e9bd8f1a6f3669e7e82c7679942 = $(`<div id="html_45e37e9bd8f1a6f3669e7e82c7679942" style="width: 100.0%; height: 100.0%;">military tension — severity 2.0 (لبنان)</div>`)[0];
+                popup_ccf37cf9cb3d437485edab0f3b9350de.setContent(html_45e37e9bd8f1a6f3669e7e82c7679942);
+            
+        
+
+        circle_marker_d1adabcdcb795622e4c11cc27968847d.bindPopup(popup_ccf37cf9cb3d437485edab0f3b9350de)
+        ;
+
+        
+    
+</script>
+</html>
