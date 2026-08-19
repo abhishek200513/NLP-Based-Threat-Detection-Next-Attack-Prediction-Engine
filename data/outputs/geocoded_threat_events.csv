@@ -1,0 +1,131 @@
+location,lat,lon,severity,severity_level,title,event_type
+Iran,32.4279,53.688,2.5,Low,How is Iran - linked  Ababil of Minab  behind the LA Metro cyberattack ? ,cyberattack
+LA,20.0171109,103.378253,2.5,Low,How is Iran - linked  Ababil of Minab  behind the LA Metro cyberattack ? ,cyberattack
+Iran,32.4279,53.688,5.0,Medium,Iran - linked group claims it hacked CA water utility serving the Central Valley,cyberattack
+the Central Valley,52.9349502,-6.8757804,5.0,Medium,Iran - linked group claims it hacked CA water utility serving the Central Valley,cyberattack
+Glico,36.0298066,139.5524576,2.5,Low,"Cyberattack hits Japan ice cream giant Glico after KFC , disrupts sushi and supermarket deliveries",cyberattack
+Japan,36.2048,138.2529,2.5,Low,"Cyberattack hits Japan ice cream giant Glico after KFC , disrupts sushi and supermarket deliveries",cyberattack
+Iran,32.4279,53.688,2.5,Low,"Cyberattack disrupts 4 banks , says Iran",cyberattack
+Krispy Kreme,51.5434467,-0.0066989,2.5,Low,"Customers may get $3 , 500 in Krispy Kreme data breach settlement",cyberattack
+Hong Kong,22.2818333,114.1582831,2.5,Low,Cyberattack on Hong Kong top appliance distributor Shun Hing Group affects data of one million people,cyberattack
+Clorox,34.0797061,-117.2350165,1.0,Low,"Clorox sees more work ahead , lowers FY26 outlook ( CLX : NYSE ) ",cyberattack
+Iran,32.4279,53.688,8.0,Critical,Israeli firm links Iran - backed hackers to Los Angeles transit cyberattack,cyberattack
+Los Angeles,34.0522,-118.2437,8.0,Critical,Israeli firm links Iran - backed hackers to Los Angeles transit cyberattack,cyberattack
+AI,18.1954947,-63.0750234,2.5,Low,Bank of England sees growing risks to financial stability from AI,cyberattack
+AI,18.1954947,-63.0750234,3.5,Medium,"Google blocked the first known AI - powered attack on 2FA accounts ; here is how hackers tried to break in , know how to stay safe",cyberattack
+AI,18.1954947,-63.0750234,2.5,Low,AI  weeks away  from unleashing cyberattack meltdown as spy bosses call for  action  ,cyberattack
+Kansas State,37.8220029,-96.878431,2.5,Low,"Canvas outage impacts University of Missouri , Kansas State students",cyberattack
+Europe,51.0,10.0,4.0,Medium,"With an eye to Russia , Europe focuses on hybrid warfare response",cyberattack
+Russia,61.524,105.3188,4.0,Medium,"With an eye to Russia , Europe focuses on hybrid warfare response",cyberattack
+Ukraine,48.3794,31.1656,4.0,Medium,Ukraine foreign minister offer recipe for improved resilience,cyberattack
+Singapore,1.357107,103.8194992,2.5,Low,Authorities investigating cyberattack on Singapore - based Global Schools Foundation,cyberattack
+US,37.0902,-95.7129,2.5,Low,Fairlife pauses US production after cyberattack breached milk brand systems,cyberattack
+Iran,32.4279,53.688,2.5,Low,"Iran says limited cyberattack disrupts services at four banks , state media says",cyberattack
+France,46.603354,1.8883335,2.5,Low,France statistics department reports cyberattack on staff data,cyberattack
+إيراني,34.6705941,50.8800096,1.0,Low,جريدة البلاد | إعلام إيراني : هجوم إلكتروني يعطل عمل 4 بنوك إيرانية,cyberattack
+Japan,36.2048,138.2529,2.5,Low,"15 - year - old allegedly used ChatGPT to hack anime platform , unsubscribed 46 , 000 users in Japan",cyberattack
+Baltiku,35.9166678,14.4819675,1.0,Low,Kremlj : NATO flote podižu tenzije na Baltiku,military tension
+НАТО,45.0195162,38.9678978,1.0,Low,Русија : војне активности НАТО - а на Арктику подижу тензије,military tension
+Romania,45.9852129,24.6859225,1.0,Low,"Căng thẳng biên giới Romania , Đông Âu lo ngại xung đột lan rộng ra khu vực",military tension
+Korea,36.638392,127.6961188,1.0,Low,"Korea Utara Marah AS Jual Rudal Canggih ke Korea Selatan , Menyebutnya Ekspor Perang",military tension
+Selatan,36.638392,127.6961188,1.0,Low,"Korea Utara Marah AS Jual Rudal Canggih ke Korea Selatan , Menyebutnya Ekspor Perang",military tension
+Iran,32.4279,53.688,1.0,Low,"AS Lancarkan Gelombang Serangan Baru ke Iran , Ketegangan Selat Hormuz Memanas dan Gencatan Senjata Kian Terancam",military tension
+Iran,32.4279,53.688,1.0,Low,"Thủ tướng Israel điện đàm căng thẳng với ông Trump , thúc đẩy nối lại chiến sự Iran",military tension
+Israel,31.0461,34.8516,1.0,Low,"Thủ tướng Israel điện đàm căng thẳng với ông Trump , thúc đẩy nối lại chiến sự Iran",military tension
+Bahrain,26.0667,50.5577,1.0,Low,"Serangan Rudal dan Drone Menyerbu , Bahrain , Qatar , dan Kuwait Siaga",military tension
+Qatar,25.3548,51.1839,1.0,Low,"Serangan Rudal dan Drone Menyerbu , Bahrain , Qatar , dan Kuwait Siaga",military tension
+nedeni,47.0910996,27.472798,1.0,Low,İran : Son gerilimlerin nedeni ateşkesin ihlali ve deniz ablukasıydı,military tension
+Iran,32.4279,53.688,1.0,Low,Trung Đông nóng rực : Iran cảnh báo ớn lạnh Israel,military tension
+Israel,31.0461,34.8516,1.0,Low,Trung Đông nóng rực : Iran cảnh báo ớn lạnh Israel,military tension
+Ancam,3.113747,117.2463185,1.0,Low,"Iran Sebut Selat Hormuz Garis Merah , Ancam Serang Infrastruktur Kawasan Teluk Jika AS Terus Serang",military tension
+Iran,32.4279,53.688,1.0,Low,"Iran Sebut Selat Hormuz Garis Merah , Ancam Serang Infrastruktur Kawasan Teluk Jika AS Terus Serang",military tension
+cena,60.2049646,24.6559783,1.0,Low,Zbog geopolitičkih tenzija cena nafta Brent oko 84 dolara,military tension
+nedeni,47.0910996,27.472798,1.0,Low,İran Meclis Başkanı Kalibaf :  Son gerilimlerin nedeni ateşkesin ihlali ve deniz ablukasıydı  ,military tension
+Israel,31.0461,34.8516,1.0,Low,"Israel báo động đỏ , nổ lớn dồn dập rung chuyển Galilee",military tension
+Bahrain,26.0667,50.5577,1.0,Low,"Iran tuyên bố tấn công Kuwait , Bahrain , căng thẳng với Mỹ tiếp tục leo thang",military tension
+Iran,32.4279,53.688,1.0,Low,"Iran tuyên bố tấn công Kuwait , Bahrain , căng thẳng với Mỹ tiếp tục leo thang",military tension
+Kuwait,29.3117,47.4818,1.0,Low,"Iran tuyên bố tấn công Kuwait , Bahrain , căng thẳng với Mỹ tiếp tục leo thang",military tension
+Iran,32.4279,53.688,2.0,Low,Iran konfirmasi 18 aset militer AS di kawasan jadi sasaran serangan,military tension
+সৌদি,0.4664372,9.4022009,1.0,Low,"হরমুজ ঘিরে সামরিক উত্তেজনা , সংযম ও কূটনীতির আহ্বান জানাল সৌদি আরব |",military tension
+Iran,32.4279,53.688,1.0,Low,"Iran Klaim Serang Pangkalan Militer AS , Ketegangan di Selat Hormuz kian Memanas",military tension
+Oman,21.0000287,57.0036901,1.0,Low,"Serangan Iran ke Fasilitas Militer AS di Oman hingga Yordania , Selat Hormuz Kembali Ditutup",military tension
+Yordania,31.1667049,36.941628,1.0,Low,"Serangan Iran ke Fasilitas Militer AS di Oman hingga Yordania , Selat Hormuz Kembali Ditutup",military tension
+Iran,32.4279,53.688,1.0,Low,"AS dan Iran Saling Serang di Selat Hormuz , Gencatan Senjata Terancam Gagal",military tension
+Qatar,25.3548,51.1839,1.0,Low,AS dan Iran Lanjutkan Negosiasi di Qatar Usai Ketegangan Hormuz Memanas,military tension
+Թեհրանը,35.6892523,51.3896004,1.0,Low,Lurer . com | Իրան – ԱՄՆ լարվածությունը սրվում է ․ Թեհրանը հայտնում է 85 ամերիկյան ռազմական օբյեկտի վրա հարվածների մասին,military tension
+Iran,32.4279,53.688,1.0,Low,"Iran Membara ! Serangan AS Tewaskan Puluhan Warga Sipil , Teheran Bersumpah Akan Membalas",military tension
+Membalas,20.0171109,103.378253,1.0,Low,"Iran Membara ! Serangan AS Tewaskan Puluhan Warga Sipil , Teheran Bersumpah Akan Membalas",military tension
+Membara,-7.0269127,110.408695,1.0,Low,"Iran Membara ! Serangan AS Tewaskan Puluhan Warga Sipil , Teheran Bersumpah Akan Membalas",military tension
+Iran,32.4279,53.688,1.0,Low,"BLISKOISTOČNI SUKOB : Rastu tenzije na Bliskom istoku – SAD ponovo gađale Iran , posrednici traže desetodnevno primirje",military tension
+Teheran,35.6892523,51.3896004,1.0,Low,"Tenzije između SAD i Irana : Tramp preti raketama , Teheran spreman na odbranu",military tension
+لبنان,33.8750629,35.843409,1.0,Low,إسرائيل تقتل 3 جنود لبنانيين في غارة على دورية عسكرية جنوب لبنان,military tension
+Iran,32.4279,53.688,2.0,Low,"Iran Sasar 18 Aset Militer AS di Dua Negara Ini , Tegaskan Siap Konfrontasi hingga  Napas Terakhir  ",military tension
+Iran,32.4279,53.688,1.0,Low,AS – Iran Kembali Saling Serang di Tengah Eskalasi Ketegangan,military tension
+Iran,32.4279,53.688,1.0,Low,"Ông Trump lạc quan về thỏa thuận với Iran , bất chấp căng thẳng quân sự leo thang",military tension
+إيراني,34.6705941,50.8800096,1.0,Low,توتر أمريكي إيراني يتصاعد وسط جمود المفاوضات النووية واستعدادات عسكرية واسعة,military tension
+Iran,32.4279,53.688,1.0,Low,Iran Tegaskan Tak Ada Solusi Militer untuk Krisis Politik,military tension
+Iran,32.4279,53.688,1.0,Low,Militer Kuwait deteksi 32 drone yang ditembakkan Iran,military tension
+Kuwait,29.3117,47.4818,1.0,Low,Militer Kuwait deteksi 32 drone yang ditembakkan Iran,military tension
+Qatar,25.3548,51.1839,1.0,Low,"AS dan Iran Lanjutkan Negosiasi di Qatar usai Ketegangan Selat Hormuz , Serangan Dihentikan Sementara",military tension
+Serangan,-8.7367964,115.2249756,1.0,Low,"AS dan Iran Lanjutkan Negosiasi di Qatar usai Ketegangan Selat Hormuz , Serangan Dihentikan Sementara",military tension
+Ancam Iran,32.4279,53.688,1.0,Low,"Trump Ngamuk , Ancam Iran dengan 1 . 000 Rudal , Perintahkan Militer Siaga Tempur",military tension
+Guatemala,15.7835,-90.2308,1.0,Low,"Guatemala races to save 60,000 case files of testimony about abuses during armed conflict - AP News",armed conflict
+Russia,61.524,105.3188,1.0,Low,Russia–Ukraine international armed conflict: Your questions answered about the ICRC’s work - ICRC,armed conflict
+Ukraine,48.3794,31.1656,1.0,Low,Russia–Ukraine international armed conflict: Your questions answered about the ICRC’s work - ICRC,armed conflict
+the Persian Gulf,34.0554039,-118.442059,1.0,Low,Conflict in the Persian Gulf and the Vulnerability of Civilian Infrastructure: Considerations of International Humanitarian Law - PRIF Blog,armed conflict
+Sudan,14.5844444,29.4917691,1.0,Low,UN warns war economy sustains armed conflict in Sudan - Jurist.org,armed conflict
+Lake Chad Region - Nature,20.0171109,103.378253,1.0,Low,How armed conflict shapes food insecurity in the Sahel and Lake Chad Region - Nature,armed conflict
+Guatemala,15.7835,-90.2308,1.0,Low,"Guatemala races to save 60,000 case files of testimony about abuses during armed conflict - Toronto Star",armed conflict
+Mali,16.3700359,-2.2900239,1.0,Low,"Trump administration weighing military options in Mali, officials say - The Washington Post",armed conflict
+Guatemala,15.7835,-90.2308,1.0,Low,"Guatemala races to save 60,000 case files of testimony about abuses during armed conflict - Temple Daily Telegram",armed conflict
+China,34.5412252,108.9237067,1.0,Low,China urges joint efforts in resource governance - China Daily Global Edition,armed conflict
+Historic First,51.1834695,-0.8607232,1.0,Low,"In Historic First, Central Africa Endorses Regional Prevention Strategy on Children and Armed Conflict - Welcome to the United Nations",armed conflict
+UK,54.7023545,-3.2765753,1.0,Low,Ukraine: Protection of Civilians in Armed Conflict - May 2026 [EN/UK/RU] - ReliefWeb,armed conflict
+Ukraine,48.3794,31.1656,1.0,Low,Ukraine: Protection of Civilians in Armed Conflict - May 2026 [EN/UK/RU] - ReliefWeb,armed conflict
+Guatemala,15.7835,-90.2308,1.0,Low,"Guatemala races to save 60,000 case files of testimony about abuses during armed conflict - The Tribune-Democrat",armed conflict
+Iran,32.4279,53.688,2.0,Low,‘Dehumanized’: Toll mounts in Iran war with strikes on civilian infrastructure - MS NOW,armed conflict
+Haiti,19.1399952,-72.3570972,1.0,Low,Haiti’s Gang Violence and the Armed Conflict Threshold: An IHL Analysis - Lieber Institute West Point,armed conflict
+Indonesia,-2.4833826,117.8902853,2.0,Low,Ministry of Creative Economy: Collaboration with Riot Games to Reach the Grassroots of Indonesia’s Gaming Ecosystem - Kementerian Ekonomi Kreatif/Badan Ekonomi Kreatif Republik Indonesia,protest OR riot
+Iran,32.4279,53.688,2.0,Low,Iran urged to stop protest-related executions - UN News,protest OR riot
+India,20.5937,78.9629,2.0,Low,India's youth-led Cockroach movement vows to continue protest after police crackdown - PBS,protest OR riot
+Hand,44.5405047,-99.0053027,2.0,Low,"Phones in Hand, India’s Young Protesters Blast Through Modi’s Media Control - The New York Times",protest OR riot
+India,20.5937,78.9629,2.0,Low,"Phones in Hand, India’s Young Protesters Blast Through Modi’s Media Control - The New York Times",protest OR riot
+India,20.5937,78.9629,2.0,Low,India’s Cockroach movement holds a capital sit-in as police crack down on protests - AP News,protest OR riot
+India,20.5937,78.9629,2.0,Low,India’s ‘Cockroach’ leaders hold talks with gov’t as protests continue - Al Jazeera,protest OR riot
+Asia,51.2086975,89.2343748,2.0,Low,"India's 'cockroach' protest escalates, squeezing Modi government - Nikkei Asia",protest OR riot
+India,20.5937,78.9629,2.0,Low,"India's 'cockroach' protest escalates, squeezing Modi government - Nikkei Asia",protest OR riot
+Modi,38.424604,21.0213306,2.0,Low,"India's 'cockroach' protest escalates, squeezing Modi government - Nikkei Asia",protest OR riot
+Houston,29.7589382,-95.3676974,2.0,Low,"Hundreds protest ICE operations in Houston, demand justice for Lorenzo Salgado Araujo - Houston Public Media",protest OR riot
+Washington,38.8950982,-77.0363849,2.0,Low,Nurses protest postpartum unit closure at MedStar Washington Hospital Center - NBC4 Washington,protest OR riot
+Wisconsin,44.4308975,-89.6884637,1.0,Low,"Police officer's fatal shooting of man with knife roils Madison, Wisconsin - PBS",protest OR riot
+India,20.5937,78.9629,2.0,Low,India ‘cockroach’ activist ends hunger strike after 26 days as protests spread - The Guardian,protest OR riot
+India,20.5937,78.9629,2.0,Low,India protest leaders say government seeks time until Saturday on demand for minister's resignation - Reuters,protest OR riot
+New Mexico,34.5802074,-105.996047,2.0,Low,New Mexico county adopts data center moratorium as residents protest Spaceport proposal - Source New Mexico,protest OR riot
+India,20.5937,78.9629,2.0,Low,“Cockroach Democracy”: Arundhati Roy on India’s Youth-Led Protest Movement & Modi’s Collapsing Support - Democracy Now!,protest OR riot
+India,20.5937,78.9629,2.0,Low,Angry young people call for nationwide day of protest in India - CNN,protest OR riot
+Chicago,41.8755616,-87.6244212,2.0,Low,Remembering victims of 1919 Chicago race riot: 38 names set in stone - Chicago Sun-Times,protest OR riot
+Charleston,32.7884363,-79.9399309,2.0,Low,Advocates keep pushing for Charleston to repeal ‘unconstitutional’ protest rules enacted 5 years ago - Post and Courier,protest OR riot
+Delhi,28.6138954,77.2090057,2.0,Low,Jantar Mantar: What is the Gen Z CJP protest in Delhi about? - BBC,protest OR riot
+India,20.5937,78.9629,2.0,Low,"Food, fury and supporters near and far keep India protest alive - Reuters",protest OR riot
+India,20.5937,78.9629,2.0,Low,A protest movement is challenging India's establishment. What to know about the 'Cockroaches' - AP News,protest OR riot
+India,20.5937,78.9629,1.0,Low,"India: Government, CJP hold talks after Wangchuk ends fast - DW.com",protest OR riot
+Wangchuk,33.7326257,77.1868783,1.0,Low,"India: Government, CJP hold talks after Wangchuk ends fast - DW.com",protest OR riot
+Modi,38.424604,21.0213306,2.0,Low,Indian students scrawl walls with protest messages aimed at Modi government - Reuters,protest OR riot
+India,20.5937,78.9629,2.0,Low,On the ground at India's 'Cockroach' protest - The Guardian,protest OR riot
+Chicago,41.8755616,-87.6244212,2.0,Low,An all-star lineup of Chicago musicians to perform a night of protest songs past and present - WBEZ Chicago,protest OR riot
+US,37.0902,-95.7129,1.0,Low,"After Palantir Beef, US Withdraws Bid to Improve Military Intel - Bloomberg.com",protest OR riot
+India,20.5937,78.9629,2.0,Low,‘Cockroach’ protests: India’s Modi promises to punish officials over exam leaks - The Guardian,protest OR riot
+India,20.5937,78.9629,2.0,Low,Can India’s youth-led protest movement bring lasting change? - Al Jazeera,protest OR riot
+India,20.5937,78.9629,2.0,Low,How Abhijeet Dipke became the face of India's first Gen Z protest movement - Reuters,protest OR riot
+East Potomac Park,38.8693955,-77.0258443,2.0,Low,Cyclists protest Trump plan to renovate East Potomac Park into championship golf course - NBC4 Washington,protest OR riot
+Washington,38.8950982,-77.0363849,2.0,Low,Cyclists protest Trump plan to renovate East Potomac Park into championship golf course - NBC4 Washington,protest OR riot
+Kootenai County,47.654857,-116.7162916,2.5,Low,Kootenai County cyberattack triggers public notifications - Coeur d'Alene Press,cyberattack
+Maryland,39.5162401,-76.9382069,2.5,Low,"Cyberattack may have exposed Chick-fil-A customer data in 10 states, including New York, Massachusetts and Maryland - CBS News",cyberattack
+Massachusetts,42.3788774,-72.032366,2.5,Low,"Cyberattack may have exposed Chick-fil-A customer data in 10 states, including New York, Massachusetts and Maryland - CBS News",cyberattack
+New York,40.7127281,-74.0060152,2.5,Low,"Cyberattack may have exposed Chick-fil-A customer data in 10 states, including New York, Massachusetts and Maryland - CBS News",cyberattack
+Dallas,32.7762719,-96.7968559,2.5,Low,"Dallas security company Brinks Home hit by cyberattack, blackmail attempt - Dallas News",cyberattack
+University City,38.6569083,-90.3103443,2.5,Low,"'Malicious' cyberattack knocks out University City online payment, permitting services for weeks - KSDK",cyberattack
+Sumner County -,37.2435967,-97.4792142,2.5,Low,Cyberattack Delays Start Of School In Sumner County - Smokey Barn News,cyberattack
+mới,54.7023545,-3.2765753,1.0,Low,Tin tức eo biển Hormuz - Hình ảnh và video clip nóng mới nhất,military tension
+Manitoba,53.7609,-98.8139,3.5,Medium,Manitoba ombudsman blasts families department for lack of cybersecurity safeguards after 2024 hack,cyberattack
+لبنان,33.8750629,35.843409,2.0,Low,عاجل . - تطورات متسارعة في الشرق الأوسط .. ضربات متبادلة بين واشنطن وطهران وعمليات عسكرية إسرائيلية جنوب لبنان,military tension
